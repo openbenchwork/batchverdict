@@ -1,0 +1,57 @@
+{
+  "adjacent_capabilities": {
+    "batch_consistency_diagnostics": {
+      "present": true,
+      "public_symbols": [
+        "BatchReport",
+        "assert_batches_consistent",
+        "compare_batched",
+        "render_batched"
+      ],
+      "scope": "Compares user-supplied batches against whole-dataset and stateful metric values; flags per-batch averaging and stateful library mismatches. Does not search or optimize over contiguous partition schedules."
+    },
+    "logit_vs_probability_diagnostics": {
+      "detector_classes": [
+        "BinaryLogits",
+        "KerasLogits",
+        "ProbabilityLogits",
+        "SigmoidSaturation"
+      ],
+      "present": true,
+      "scope": "Explains cross-library disagreements when predictions are logits versus probabilities and suggests fixes in prose; does not compute exact attainable bounds or shared-schedule paired reversal witnesses."
+    }
+  },
+  "api_symbols_total": 516,
+  "equivalent_capability_probe": {
+    "exact_contiguous_partition_bounds_api": {
+      "present": false,
+      "symbol_name_matches": []
+    },
+    "explicit_preprocessing_stabilization_api": {
+      "present": false,
+      "symbol_name_matches": []
+    },
+    "shared_schedule_paired_reversal_witness_api": {
+      "present": false,
+      "symbol_name_matches": []
+    }
+  },
+  "honest_prior_art_note": "metric-diff 0.2.0a1 is the closest adjacent tool. It diagnoses cross-library metric disagreements and batch-averaging/stateful bugs, including logit-vs-probability mismatches. Its probed API has no exact optimization over contiguous batch partitions, no paired shared-schedule model-selection reversal search, and no explicit declared-logit preprocessing stability check. batchverdict targets those missing capabilities; it does not claim metric-diff's conformance matrix or multi-library diagnosis.",
+  "keyword_counts_across_python_sources": {
+    "attainable": 0,
+    "batch schedule": 0,
+    "contiguous": 0,
+    "dynamic programming": 0,
+    "partition": 2,
+    "reversal": 0,
+    "reverses": 0,
+    "stabiliz": 0
+  },
+  "method": "Downloaded the published PyPI wheel read-only, verified its sha256, enumerated Python modules/AST symbols and keyword counts; bounded single-version API probe.",
+  "package": "metric-diff",
+  "probe_date": "2026-12-27",
+  "python_files": 15,
+  "version": "0.2.0a1",
+  "wheel_sha256": "c6971a8a4ec0ec7f9576cdf7f6ad1078ea629d68cb951a2dcf473f4adefc5474",
+  "wheel_url": "https://files.pythonhosted.org/packages/43/00/e687e4f18d117bbb91ba49f05eb5cc9f34f040ca776856cbc8184e39d792/metric_diff-0.2.0a1-py3-none-any.whl"
+}

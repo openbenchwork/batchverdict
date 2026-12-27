@@ -1,0 +1,75 @@
+{
+  "accuracy_example": {
+    "absolute_difference": 0.666666657,
+    "predictions": [
+      0.2,
+      0.2,
+      -1.0
+    ],
+    "single_batch_accuracy": 1.0,
+    "single_batch_schedule": [
+      [
+        0,
+        3
+      ]
+    ],
+    "split_batch_accuracy": 0.333333343,
+    "split_batch_schedule": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "targets": [
+      1,
+      1,
+      0
+    ]
+  },
+  "auroc": {
+    "absolute_difference": 1.0,
+    "passed": true,
+    "single_batch_auroc": 1.0,
+    "single_batch_schedule": [
+      [
+        0,
+        4
+      ]
+    ],
+    "split_batch_auroc": 0.0,
+    "split_batch_schedule": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "threshold": 0.25
+  },
+  "identical_ordered_predictions": true,
+  "issue": "Lightning-AI/torchmetrics#2195",
+  "predictions": [
+    -2.0,
+    -2.0,
+    -2.0,
+    0.1
+  ],
+  "targets": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "torchmetrics_version": "1.8.2"
+}

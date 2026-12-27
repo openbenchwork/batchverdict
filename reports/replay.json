@@ -1,0 +1,7752 @@
+{
+  "all_200_scores_match": true,
+  "datasets": [
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.555555556,
+        "max_accuracy": 0.666666667,
+        "max_correct": 6,
+        "min_accuracy": 0.111111111,
+        "min_correct": 1
+      },
+      "id": 0,
+      "n": 9,
+      "preds": [
+        0.356327034,
+        0.241359453,
+        0.440333352,
+        -0.96740723,
+        0.259766916,
+        0.35575162,
+        0.233969824,
+        0.659553649,
+        0.586456133
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.111111111,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.111111112
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555001,
+      "targets": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.2,
+        "max_accuracy": 0.7,
+        "max_correct": 7,
+        "min_accuracy": 0.5,
+        "min_correct": 5
+      },
+      "id": 1,
+      "n": 10,
+      "preds": [
+        2.444453935,
+        -0.246838178,
+        0.357849581,
+        0.340211804,
+        0.387759515,
+        0.307551047,
+        0.916618386,
+        0.083978159,
+        0.82264643,
+        -0.352175343
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.7,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.699999988
+        }
+      ],
+      "seed": 555002,
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.363636364,
+        "max_accuracy": 0.545454545,
+        "max_correct": 6,
+        "min_accuracy": 0.181818182,
+        "min_correct": 2
+      },
+      "id": 2,
+      "n": 11,
+      "preds": [
+        0.376096316,
+        0.162063848,
+        0.176825745,
+        0.853035526,
+        2.186402763,
+        -2.182865017,
+        -1.112711502,
+        0.941588125,
+        0.322526953,
+        0.739801895,
+        0.445280956
+      ],
+      "replays": [
+        {
+          "abs_error": 5e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.181818182,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.181818187
+        },
+        {
+          "abs_error": 1.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.545454545,
+          "schedule": [
+            [
+              0,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.545454562
+        }
+      ],
+      "seed": 555003,
+      "targets": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.416666667,
+        "max_accuracy": 0.666666667,
+        "max_correct": 8,
+        "min_accuracy": 0.25,
+        "min_correct": 3
+      },
+      "id": 3,
+      "n": 12,
+      "preds": [
+        0.103867273,
+        -0.15535845,
+        0.227756582,
+        0.571636054,
+        0.127510425,
+        1.860825911,
+        -0.260230827,
+        2.038499509,
+        0.289290731,
+        0.449051652,
+        0.810875794,
+        0.59226379
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.25,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.25
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              8,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555004,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.166666667,
+        "max_accuracy": 0.666666667,
+        "max_correct": 4,
+        "min_accuracy": 0.5,
+        "min_correct": 3
+      },
+      "id": 4,
+      "n": 6,
+      "preds": [
+        0.57370929,
+        0.312217169,
+        0.829325046,
+        -1.395991313,
+        2.090586312,
+        1.576687108
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555005,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.142857143,
+        "max_accuracy": 0.714285714,
+        "max_correct": 5,
+        "min_accuracy": 0.571428571,
+        "min_correct": 4
+      },
+      "id": 5,
+      "n": 7,
+      "preds": [
+        -0.310599125,
+        -0.23155196,
+        0.93981346,
+        0.242439964,
+        0.569411065,
+        0.956870761,
+        -0.734982812
+      ],
+      "replays": [
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.571428571,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.571428597
+        },
+        {
+          "abs_error": 1.7e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.714285714,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.714285731
+        }
+      ],
+      "seed": 555006,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.375,
+        "max_accuracy": 0.625,
+        "max_correct": 5,
+        "min_accuracy": 0.25,
+        "min_correct": 2
+      },
+      "id": 6,
+      "n": 8,
+      "preds": [
+        0.453532171,
+        0.910036275,
+        0.30236329,
+        0.233510977,
+        -1.569508455,
+        0.408332821,
+        0.797920597,
+        0.076044618
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.25,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.25
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.625,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.625
+        }
+      ],
+      "seed": 555007,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.222222222,
+        "max_accuracy": 0.777777778,
+        "max_correct": 7,
+        "min_accuracy": 0.555555556,
+        "min_correct": 5
+      },
+      "id": 7,
+      "n": 9,
+      "preds": [
+        0.831662911,
+        0.793862576,
+        0.704262531,
+        -0.649001298,
+        1.342678871,
+        0.053263397,
+        1.473445839,
+        0.306787611,
+        1.928268852
+      ],
+      "replays": [
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.555555556,
+          "schedule": [
+            [
+              0,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.555555582
+        },
+        {
+          "abs_error": 1.3e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.777777778,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.777777791
+        }
+      ],
+      "seed": 555008,
+      "targets": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.2,
+        "max_accuracy": 0.9,
+        "max_correct": 9,
+        "min_accuracy": 0.7,
+        "min_correct": 7
+      },
+      "id": 8,
+      "n": 10,
+      "preds": [
+        0.556059324,
+        0.769567753,
+        0.879999844,
+        0.1542973,
+        0.248399643,
+        0.976133774,
+        0.393721725,
+        0.633733182,
+        0.310614431,
+        -1.745259861
+      ],
+      "replays": [
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.7,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.699999988
+        },
+        {
+          "abs_error": 2.4e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.9,
+          "schedule": [
+            [
+              0,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.899999976
+        }
+      ],
+      "seed": 555009,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.454545455,
+        "max_accuracy": 0.545454545,
+        "max_correct": 6,
+        "min_accuracy": 0.090909091,
+        "min_correct": 1
+      },
+      "id": 9,
+      "n": 11,
+      "preds": [
+        1.507118438,
+        0.688209881,
+        0.263984056,
+        0.328096754,
+        0.40726702,
+        1.211251748,
+        0.548934351,
+        0.11391806,
+        -1.949399569,
+        0.447514937,
+        -1.959626915
+      ],
+      "replays": [
+        {
+          "abs_error": 3e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.090909091,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.090909094
+        },
+        {
+          "abs_error": 1.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.545454545,
+          "schedule": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              8,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.545454562
+        }
+      ],
+      "seed": 555010,
+      "targets": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.75,
+        "max_correct": 9,
+        "min_accuracy": 0.25,
+        "min_correct": 3
+      },
+      "id": 10,
+      "n": 12,
+      "preds": [
+        0.328953939,
+        1.707316934,
+        0.239129045,
+        2.454476385,
+        0.100310779,
+        0.456578781,
+        0.390529503,
+        0.958800676,
+        -1.399512066,
+        1.23207672,
+        0.552712658,
+        0.049508545
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.25,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              7,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.25
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.75,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.75
+        }
+      ],
+      "seed": 555011,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.666666667,
+        "max_correct": 4,
+        "min_accuracy": 0.166666667,
+        "min_correct": 1
+      },
+      "id": 11,
+      "n": 6,
+      "preds": [
+        0.155360116,
+        0.418948682,
+        -0.667610269,
+        0.436207362,
+        0.816856324,
+        0.577199996
+      ],
+      "replays": [
+        {
+          "abs_error": 5e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.166666667,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.166666672
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555012,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.428571429,
+        "max_accuracy": 0.428571429,
+        "max_correct": 3,
+        "min_accuracy": 0.0,
+        "min_correct": 0
+      },
+      "id": 12,
+      "n": 7,
+      "preds": [
+        -1.471633524,
+        1.718807079,
+        0.354863751,
+        0.203082408,
+        0.106568586,
+        0.571723472,
+        -0.546922058
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.0,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.0
+        },
+        {
+          "abs_error": 4e-09,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.428571429,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.428571433
+        }
+      ],
+      "seed": 555013,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.25,
+        "max_accuracy": 0.625,
+        "max_correct": 5,
+        "min_accuracy": 0.375,
+        "min_correct": 3
+      },
+      "id": 13,
+      "n": 8,
+      "preds": [
+        -0.93286099,
+        0.802315088,
+        0.598584482,
+        0.334732471,
+        0.1061009,
+        0.543921623,
+        0.191092051,
+        0.425914741
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.375,
+          "schedule": [
+            [
+              0,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.375
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.625,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.625
+        }
+      ],
+      "seed": 555014,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.444444444,
+        "max_accuracy": 0.666666667,
+        "max_correct": 6,
+        "min_accuracy": 0.222222222,
+        "min_correct": 2
+      },
+      "id": 14,
+      "n": 9,
+      "preds": [
+        0.047668702,
+        0.773826293,
+        0.837584698,
+        -1.446196103,
+        0.445474562,
+        0.230310894,
+        0.316896896,
+        1.605650891,
+        0.699761208
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.222222222,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.222222224
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555015,
+      "targets": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.4,
+        "max_accuracy": 0.7,
+        "max_correct": 7,
+        "min_accuracy": 0.3,
+        "min_correct": 3
+      },
+      "id": 15,
+      "n": 10,
+      "preds": [
+        0.523784951,
+        0.462412016,
+        -1.774380835,
+        0.758463247,
+        0.390154681,
+        0.308025798,
+        0.824336635,
+        0.708875053,
+        0.804648296,
+        0.305384723
+      ],
+      "replays": [
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.3,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.300000012
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.7,
+          "schedule": [
+            [
+              0,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.699999988
+        }
+      ],
+      "seed": 555016,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.454545455,
+        "max_accuracy": 0.818181818,
+        "max_correct": 9,
+        "min_accuracy": 0.363636364,
+        "min_correct": 4
+      },
+      "id": 16,
+      "n": 11,
+      "preds": [
+        0.309140158,
+        0.714789256,
+        -1.039936728,
+        0.386467469,
+        -1.255729649,
+        0.124043613,
+        0.770977184,
+        0.053243423,
+        -2.355999114,
+        0.756898539,
+        0.230875056
+      ],
+      "replays": [
+        {
+          "abs_error": 1.1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.363636364,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.363636374
+        },
+        {
+          "abs_error": 5e-09,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.818181818,
+          "schedule": [
+            [
+              0,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.818181813
+        }
+      ],
+      "seed": 555017,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.416666667,
+        "max_accuracy": 0.583333333,
+        "max_correct": 7,
+        "min_accuracy": 0.166666667,
+        "min_correct": 2
+      },
+      "id": 17,
+      "n": 12,
+      "preds": [
+        0.278068844,
+        0.023162177,
+        0.432476331,
+        0.075626433,
+        -0.201069254,
+        0.527899113,
+        -0.418090277,
+        1.559621781,
+        0.831323564,
+        0.349192978,
+        0.183337568,
+        -2.390447111
+      ],
+      "replays": [
+        {
+          "abs_error": 5e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.166666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              10
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              11,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.166666672
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.583333333,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.583333313
+        }
+      ],
+      "seed": 555018,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.666666667,
+        "max_correct": 4,
+        "min_accuracy": 0.166666667,
+        "min_correct": 1
+      },
+      "id": 18,
+      "n": 6,
+      "preds": [
+        0.396123762,
+        0.140040699,
+        0.35891003,
+        0.896125746,
+        0.296218587,
+        -1.692242267
+      ],
+      "replays": [
+        {
+          "abs_error": 5e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.166666667,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.166666672
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555019,
+      "targets": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.285714286,
+        "max_accuracy": 0.714285714,
+        "max_correct": 5,
+        "min_accuracy": 0.428571429,
+        "min_correct": 3
+      },
+      "id": 19,
+      "n": 7,
+      "preds": [
+        0.135108396,
+        -1.249872567,
+        -0.933720015,
+        -1.320012055,
+        0.608037369,
+        0.842515143,
+        0.093837123
+      ],
+      "replays": [
+        {
+          "abs_error": 4e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.428571429,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.428571433
+        },
+        {
+          "abs_error": 1.7e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.714285714,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.714285731
+        }
+      ],
+      "seed": 555020,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.375,
+        "max_accuracy": 0.75,
+        "max_correct": 6,
+        "min_accuracy": 0.375,
+        "min_correct": 3
+      },
+      "id": 20,
+      "n": 8,
+      "preds": [
+        0.10239963,
+        0.452942441,
+        0.875233609,
+        0.670811533,
+        -1.839483654,
+        2.246043596,
+        0.092485423,
+        0.476690448
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.375,
+          "schedule": [
+            [
+              0,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.375
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.75,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.75
+        }
+      ],
+      "seed": 555021,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 6,
+        "min_accuracy": 0.333333333,
+        "min_correct": 3
+      },
+      "id": 21,
+      "n": 9,
+      "preds": [
+        -1.464868635,
+        0.72876351,
+        0.435967838,
+        0.309740428,
+        -1.035460302,
+        1.978336298,
+        0.636587019,
+        0.63021041,
+        0.116484995
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555022,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.4,
+        "max_accuracy": 0.5,
+        "max_correct": 5,
+        "min_accuracy": 0.1,
+        "min_correct": 1
+      },
+      "id": 22,
+      "n": 10,
+      "preds": [
+        0.279628619,
+        0.074058349,
+        0.132750632,
+        1.355524281,
+        0.079681353,
+        0.840743964,
+        -0.508497473,
+        -0.449433768,
+        0.064321891,
+        1.368994775
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.1,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.100000001
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        }
+      ],
+      "seed": 555023,
+      "targets": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.363636364,
+        "max_accuracy": 0.636363636,
+        "max_correct": 7,
+        "min_accuracy": 0.272727273,
+        "min_correct": 3
+      },
+      "id": 23,
+      "n": 11,
+      "preds": [
+        0.951516344,
+        2.430280012,
+        0.336115517,
+        0.196366086,
+        0.189620644,
+        1.341637104,
+        0.538318278,
+        -1.937775856,
+        0.550257812,
+        2.491718837,
+        0.273839291
+      ],
+      "replays": [
+        {
+          "abs_error": 8e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.272727273,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.272727281
+        },
+        {
+          "abs_error": 1.1e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.636363636,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.636363626
+        }
+      ],
+      "seed": 555024,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 8,
+        "min_accuracy": 0.333333333,
+        "min_correct": 4
+      },
+      "id": 24,
+      "n": 12,
+      "preds": [
+        0.290849311,
+        -1.279013987,
+        -0.897500429,
+        0.389237962,
+        0.800808662,
+        1.815883902,
+        1.675918279,
+        -1.850615595,
+        0.245121372,
+        0.158412234,
+        0.096564196,
+        -0.268974004
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555025,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.833333333,
+        "max_correct": 5,
+        "min_accuracy": 0.333333333,
+        "min_correct": 2
+      },
+      "id": 25,
+      "n": 6,
+      "preds": [
+        2.239909846,
+        0.316993641,
+        0.275560986,
+        0.050536504,
+        0.205421282,
+        -1.706428045
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.833333333,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.833333313
+        }
+      ],
+      "seed": 555026,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.285714286,
+        "max_accuracy": 0.571428571,
+        "max_correct": 4,
+        "min_accuracy": 0.285714286,
+        "min_correct": 2
+      },
+      "id": 26,
+      "n": 7,
+      "preds": [
+        0.89327963,
+        0.210301671,
+        0.466668793,
+        -1.294179408,
+        0.184134179,
+        0.275411666,
+        0.315079011
+      ],
+      "replays": [
+        {
+          "abs_error": 1.3e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.285714286,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.285714298
+        },
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.571428571,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.571428597
+        }
+      ],
+      "seed": 555027,
+      "targets": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.25,
+        "max_accuracy": 0.875,
+        "max_correct": 7,
+        "min_accuracy": 0.625,
+        "min_correct": 5
+      },
+      "id": 27,
+      "n": 8,
+      "preds": [
+        -1.307469808,
+        0.392974781,
+        0.092963243,
+        1.742248474,
+        -2.244836843,
+        2.010875343,
+        1.954998376,
+        -1.817595835
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.625,
+          "schedule": [
+            [
+              0,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.625
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.875,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.875
+        }
+      ],
+      "seed": 555028,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.222222222,
+        "max_accuracy": 0.888888889,
+        "max_correct": 8,
+        "min_accuracy": 0.666666667,
+        "min_correct": 6
+      },
+      "id": 28,
+      "n": 9,
+      "preds": [
+        -0.459027706,
+        0.405592816,
+        0.831735589,
+        0.772374916,
+        0.339630748,
+        0.371484667,
+        -0.509320338,
+        0.778854875,
+        -2.226443839
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        },
+        {
+          "abs_error": 7e-09,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.888888889,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.888888896
+        }
+      ],
+      "seed": 555029,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.4,
+        "max_accuracy": 0.8,
+        "max_correct": 8,
+        "min_accuracy": 0.4,
+        "min_correct": 4
+      },
+      "id": 29,
+      "n": 10,
+      "preds": [
+        1.5189091,
+        -1.902676336,
+        1.601173495,
+        0.226281926,
+        -0.236439433,
+        0.387809947,
+        0.08449725,
+        0.974511275,
+        1.77917147,
+        0.026561674
+      ],
+      "replays": [
+        {
+          "abs_error": 6e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.4,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.400000006
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.8,
+          "schedule": [
+            [
+              0,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.800000012
+        }
+      ],
+      "seed": 555030,
+      "targets": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.636363636,
+        "max_accuracy": 0.727272727,
+        "max_correct": 8,
+        "min_accuracy": 0.090909091,
+        "min_correct": 1
+      },
+      "id": 30,
+      "n": 11,
+      "preds": [
+        0.254777391,
+        0.899943773,
+        0.030510555,
+        -1.176952913,
+        0.027783624,
+        0.227889649,
+        0.201154306,
+        2.134525473,
+        0.406908494,
+        0.057376864,
+        0.030297203
+      ],
+      "replays": [
+        {
+          "abs_error": 3e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.090909091,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.090909094
+        },
+        {
+          "abs_error": 2.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.727272727,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.727272749
+        }
+      ],
+      "seed": 555031,
+      "targets": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.416666667,
+        "max_accuracy": 0.583333333,
+        "max_correct": 7,
+        "min_accuracy": 0.166666667,
+        "min_correct": 2
+      },
+      "id": 31,
+      "n": 12,
+      "preds": [
+        0.916631026,
+        0.142934122,
+        -1.250602823,
+        0.384356045,
+        0.215531483,
+        -1.720741548,
+        2.02812473,
+        0.059121645,
+        0.236450626,
+        0.174101528,
+        0.957796827,
+        0.127417053
+      ],
+      "replays": [
+        {
+          "abs_error": 5e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.166666667,
+          "schedule": [
+            [
+              0,
+              9
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.166666672
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.583333333,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.583333313
+        }
+      ],
+      "seed": 555032,
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 4,
+        "min_accuracy": 0.333333333,
+        "min_correct": 2
+      },
+      "id": 32,
+      "n": 6,
+      "preds": [
+        -0.590173218,
+        0.095894232,
+        0.737510592,
+        -2.028200043,
+        0.446028459,
+        1.242323387
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555033,
+      "targets": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.428571429,
+        "max_accuracy": 0.571428571,
+        "max_correct": 4,
+        "min_accuracy": 0.142857143,
+        "min_correct": 1
+      },
+      "id": 33,
+      "n": 7,
+      "preds": [
+        0.348119978,
+        0.807870214,
+        1.600377731,
+        0.214525363,
+        -0.52727056,
+        -0.136280259,
+        0.276274019
+      ],
+      "replays": [
+        {
+          "abs_error": 6e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.142857143,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.142857149
+        },
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.571428571,
+          "schedule": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.571428597
+        }
+      ],
+      "seed": 555034,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.25,
+        "max_accuracy": 1.0,
+        "max_correct": 8,
+        "min_accuracy": 0.75,
+        "min_correct": 6
+      },
+      "id": 34,
+      "n": 8,
+      "preds": [
+        0.452432806,
+        0.331113147,
+        0.268598536,
+        0.594836496,
+        0.69869702,
+        0.975744053,
+        -1.37972973,
+        0.903516627
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.75,
+          "schedule": [
+            [
+              0,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.75
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 1.0,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 1.0
+        }
+      ],
+      "seed": 555035,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.111111111,
+        "max_accuracy": 0.777777778,
+        "max_correct": 7,
+        "min_accuracy": 0.666666667,
+        "min_correct": 6
+      },
+      "id": 35,
+      "n": 9,
+      "preds": [
+        0.855230326,
+        -1.647930634,
+        1.389593706,
+        -1.391357951,
+        -1.487216214,
+        0.371790322,
+        1.978509959,
+        -2.424413531,
+        1.376773816
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        },
+        {
+          "abs_error": 1.3e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.777777778,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.777777791
+        }
+      ],
+      "seed": 555036,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.9,
+        "max_correct": 9,
+        "min_accuracy": 0.4,
+        "min_correct": 4
+      },
+      "id": 36,
+      "n": 10,
+      "preds": [
+        0.156362692,
+        0.102253996,
+        0.435948529,
+        -0.649044664,
+        0.104498338,
+        0.944084276,
+        0.185294578,
+        0.365718376,
+        0.307492135,
+        0.39774142
+      ],
+      "replays": [
+        {
+          "abs_error": 6e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.4,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.400000006
+        },
+        {
+          "abs_error": 2.4e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.9,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.899999976
+        }
+      ],
+      "seed": 555037,
+      "targets": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.272727273,
+        "max_accuracy": 0.727272727,
+        "max_correct": 8,
+        "min_accuracy": 0.454545455,
+        "min_correct": 5
+      },
+      "id": 37,
+      "n": 11,
+      "preds": [
+        -0.352954193,
+        -0.384670137,
+        1.436632954,
+        0.042886893,
+        -1.109848592,
+        0.4324032,
+        0.830505781,
+        0.242053403,
+        0.383303113,
+        0.172509248,
+        0.247219353
+      ],
+      "replays": [
+        {
+          "abs_error": 1.4e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.454545455,
+          "schedule": [
+            [
+              0,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.454545468
+        },
+        {
+          "abs_error": 2.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.727272727,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.727272749
+        }
+      ],
+      "seed": 555038,
+      "targets": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.416666667,
+        "max_accuracy": 0.833333333,
+        "max_correct": 10,
+        "min_accuracy": 0.416666667,
+        "min_correct": 5
+      },
+      "id": 38,
+      "n": 12,
+      "preds": [
+        0.458335588,
+        0.37437463,
+        0.905284626,
+        0.390022953,
+        0.069278653,
+        0.778984077,
+        0.616593514,
+        0.884304014,
+        -0.29598175,
+        0.402817054,
+        2.061815324,
+        -1.121431825
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.416666667,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.416666657
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.833333333,
+          "schedule": [
+            [
+              0,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.833333313
+        }
+      ],
+      "seed": 555039,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.833333333,
+        "max_correct": 5,
+        "min_accuracy": 0.5,
+        "min_correct": 3
+      },
+      "id": 39,
+      "n": 6,
+      "preds": [
+        0.21773778,
+        0.171148668,
+        0.228221838,
+        -0.44627402,
+        1.47873541,
+        -2.082058194
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.833333333,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.833333313
+        }
+      ],
+      "seed": 555040,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.428571429,
+        "max_accuracy": 0.857142857,
+        "max_correct": 6,
+        "min_accuracy": 0.428571429,
+        "min_correct": 3
+      },
+      "id": 40,
+      "n": 7,
+      "preds": [
+        2.446953507,
+        0.722829943,
+        0.357079586,
+        0.067786144,
+        0.737460239,
+        -1.731194435,
+        0.388431257
+      ],
+      "replays": [
+        {
+          "abs_error": 4e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.428571429,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.428571433
+        },
+        {
+          "abs_error": 9e-09,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.857142857,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.857142866
+        }
+      ],
+      "seed": 555041,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.25,
+        "max_accuracy": 0.5,
+        "max_correct": 4,
+        "min_accuracy": 0.25,
+        "min_correct": 2
+      },
+      "id": 41,
+      "n": 8,
+      "preds": [
+        0.4470885,
+        2.355888871,
+        0.241673398,
+        -0.246823567,
+        0.586749045,
+        0.547080935,
+        -0.887386941,
+        1.793941068
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.25,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.25
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        }
+      ],
+      "seed": 555042,
+      "targets": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 6,
+        "min_accuracy": 0.333333333,
+        "min_correct": 3
+      },
+      "id": 42,
+      "n": 9,
+      "preds": [
+        0.375309802,
+        -2.121374049,
+        0.439333171,
+        0.311697954,
+        -1.949976877,
+        0.943543523,
+        1.622368079,
+        1.288596086,
+        0.933517941
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555043,
+      "targets": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.4,
+        "max_accuracy": 0.8,
+        "max_correct": 8,
+        "min_accuracy": 0.4,
+        "min_correct": 4
+      },
+      "id": 43,
+      "n": 10,
+      "preds": [
+        0.186791605,
+        -0.208653524,
+        0.380442142,
+        1.764807687,
+        0.15438377,
+        0.243976346,
+        0.333137073,
+        0.779832539,
+        -1.217148576,
+        0.718821485
+      ],
+      "replays": [
+        {
+          "abs_error": 6e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.4,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.400000006
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.8,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.800000012
+        }
+      ],
+      "seed": 555044,
+      "targets": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.272727273,
+        "max_accuracy": 0.636363636,
+        "max_correct": 7,
+        "min_accuracy": 0.363636364,
+        "min_correct": 4
+      },
+      "id": 44,
+      "n": 11,
+      "preds": [
+        0.390753283,
+        0.832163927,
+        -0.417181593,
+        0.602693792,
+        0.458197291,
+        0.587203915,
+        0.478038694,
+        0.310265074,
+        -1.864186186,
+        -0.167487297,
+        -2.379317962
+      ],
+      "replays": [
+        {
+          "abs_error": 1.1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.363636364,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.363636374
+        },
+        {
+          "abs_error": 1.1e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.636363636,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.636363626
+        }
+      ],
+      "seed": 555045,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.416666667,
+        "max_accuracy": 0.75,
+        "max_correct": 9,
+        "min_accuracy": 0.333333333,
+        "min_correct": 4
+      },
+      "id": 45,
+      "n": 12,
+      "preds": [
+        0.033147454,
+        1.747513196,
+        0.18443218,
+        0.426631303,
+        -1.233991383,
+        0.406584642,
+        1.720181771,
+        -1.780957504,
+        0.706713844,
+        -1.309474495,
+        0.274560761,
+        1.971942524
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.75,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              11,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.75
+        }
+      ],
+      "seed": 555046,
+      "targets": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.833333333,
+        "max_correct": 5,
+        "min_accuracy": 0.333333333,
+        "min_correct": 2
+      },
+      "id": 46,
+      "n": 6,
+      "preds": [
+        -1.399082573,
+        -0.895266442,
+        -1.298523985,
+        0.391111948,
+        0.351195658,
+        0.129702852
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.833333333,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.833333313
+        }
+      ],
+      "seed": 555047,
+      "targets": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.428571429,
+        "max_accuracy": 0.714285714,
+        "max_correct": 5,
+        "min_accuracy": 0.285714286,
+        "min_correct": 2
+      },
+      "id": 47,
+      "n": 7,
+      "preds": [
+        -1.701602135,
+        -1.134089972,
+        0.206650235,
+        0.464325502,
+        0.223433783,
+        0.381512514,
+        0.155074979
+      ],
+      "replays": [
+        {
+          "abs_error": 1.3e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.285714286,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.285714298
+        },
+        {
+          "abs_error": 1.7e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.714285714,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.714285731
+        }
+      ],
+      "seed": 555048,
+      "targets": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.625,
+        "max_correct": 5,
+        "min_accuracy": 0.125,
+        "min_correct": 1
+      },
+      "id": 48,
+      "n": 8,
+      "preds": [
+        0.430645302,
+        0.242892365,
+        -0.202731826,
+        0.30300213,
+        0.910002768,
+        0.036276504,
+        -0.504885336,
+        0.452995893
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.125,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.125
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.625,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.625
+        }
+      ],
+      "seed": 555049,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.555555556,
+        "max_correct": 5,
+        "min_accuracy": 0.222222222,
+        "min_correct": 2
+      },
+      "id": 49,
+      "n": 9,
+      "preds": [
+        0.406461399,
+        0.149816688,
+        1.559374709,
+        0.937152369,
+        0.527735933,
+        0.448484055,
+        0.249655385,
+        0.749650456,
+        -0.675424311
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.222222222,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.222222224
+        },
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.555555556,
+          "schedule": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.555555582
+        }
+      ],
+      "seed": 555050,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.3,
+        "max_accuracy": 0.7,
+        "max_correct": 7,
+        "min_accuracy": 0.4,
+        "min_correct": 4
+      },
+      "id": 50,
+      "n": 10,
+      "preds": [
+        0.549456146,
+        -1.880443327,
+        2.063382245,
+        0.195099448,
+        0.259301079,
+        0.427470165,
+        0.422271676,
+        0.148333385,
+        0.894008244,
+        2.488981254
+      ],
+      "replays": [
+        {
+          "abs_error": 6e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.4,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.400000006
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.7,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.699999988
+        }
+      ],
+      "seed": 555051,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.545454545,
+        "max_accuracy": 0.909090909,
+        "max_correct": 10,
+        "min_accuracy": 0.363636364,
+        "min_correct": 4
+      },
+      "id": 51,
+      "n": 11,
+      "preds": [
+        -0.577464155,
+        -1.621956588,
+        0.293518046,
+        0.41111809,
+        0.424893277,
+        -0.953107278,
+        1.469360733,
+        0.394650793,
+        0.189962189,
+        -0.941649703,
+        0.473234142
+      ],
+      "replays": [
+        {
+          "abs_error": 1.1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.363636364,
+          "schedule": [
+            [
+              0,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.363636374
+        },
+        {
+          "abs_error": 2.7e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.909090909,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.909090936
+        }
+      ],
+      "seed": 555052,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.583333333,
+        "max_correct": 7,
+        "min_accuracy": 0.083333333,
+        "min_correct": 1
+      },
+      "id": 52,
+      "n": 12,
+      "preds": [
+        0.424223292,
+        -1.840944044,
+        0.939692781,
+        0.169060667,
+        0.187890118,
+        -1.401728925,
+        0.335747929,
+        0.363086858,
+        0.164011945,
+        0.564884111,
+        0.086201228,
+        0.782115057
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.083333333,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.083333336
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.583333333,
+          "schedule": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.583333313
+        }
+      ],
+      "seed": 555053,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.5,
+        "max_correct": 3,
+        "min_accuracy": 0.0,
+        "min_correct": 0
+      },
+      "id": 53,
+      "n": 6,
+      "preds": [
+        0.35457031,
+        0.172175057,
+        -1.608681634,
+        0.124988577,
+        -0.219992726,
+        1.396329853
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.0,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.0
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        }
+      ],
+      "seed": 555054,
+      "targets": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.285714286,
+        "max_accuracy": 0.714285714,
+        "max_correct": 5,
+        "min_accuracy": 0.428571429,
+        "min_correct": 3
+      },
+      "id": 54,
+      "n": 7,
+      "preds": [
+        -1.949632332,
+        0.311652042,
+        0.65511218,
+        -1.342227986,
+        0.844656633,
+        0.139699166,
+        0.941827
+      ],
+      "replays": [
+        {
+          "abs_error": 4e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.428571429,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.428571433
+        },
+        {
+          "abs_error": 1.7e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.714285714,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.714285731
+        }
+      ],
+      "seed": 555055,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.375,
+        "max_accuracy": 0.5,
+        "max_correct": 4,
+        "min_accuracy": 0.125,
+        "min_correct": 1
+      },
+      "id": 55,
+      "n": 8,
+      "preds": [
+        0.22630456,
+        0.232466984,
+        0.368052907,
+        0.221493319,
+        0.667089981,
+        0.137164836,
+        -0.732435586,
+        0.696607462
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.125,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.125
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        }
+      ],
+      "seed": 555056,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.444444444,
+        "max_accuracy": 0.555555556,
+        "max_correct": 5,
+        "min_accuracy": 0.111111111,
+        "min_correct": 1
+      },
+      "id": 56,
+      "n": 9,
+      "preds": [
+        1.792875682,
+        -1.907619446,
+        0.471484305,
+        0.187986587,
+        0.347673054,
+        0.575020988,
+        0.460246544,
+        -0.256146076,
+        0.722017745
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.111111111,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.111111112
+        },
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.555555556,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.555555582
+        }
+      ],
+      "seed": 555057,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.3,
+        "max_accuracy": 0.8,
+        "max_correct": 8,
+        "min_accuracy": 0.5,
+        "min_correct": 5
+      },
+      "id": 57,
+      "n": 10,
+      "preds": [
+        -1.208640996,
+        0.124553808,
+        -0.702298004,
+        0.634672905,
+        -0.781157066,
+        1.121618198,
+        0.185211551,
+        -0.53663115,
+        0.719862943,
+        0.373587535
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.8,
+          "schedule": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.800000012
+        }
+      ],
+      "seed": 555058,
+      "targets": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.272727273,
+        "max_accuracy": 0.454545455,
+        "max_correct": 5,
+        "min_accuracy": 0.181818182,
+        "min_correct": 2
+      },
+      "id": 58,
+      "n": 11,
+      "preds": [
+        1.709253032,
+        -0.392806888,
+        0.867842897,
+        -2.097519112,
+        1.471511263,
+        0.164274871,
+        0.44506571,
+        0.930466405,
+        0.575637596,
+        0.445149935,
+        0.871194088
+      ],
+      "replays": [
+        {
+          "abs_error": 5e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.181818182,
+          "schedule": [
+            [
+              0,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.181818187
+        },
+        {
+          "abs_error": 1.4e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.454545455,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.454545468
+        }
+      ],
+      "seed": 555059,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 8,
+        "min_accuracy": 0.333333333,
+        "min_correct": 4
+      },
+      "id": 59,
+      "n": 12,
+      "preds": [
+        0.361638062,
+        -1.338075892,
+        0.409528997,
+        0.959936453,
+        -0.922883184,
+        0.067958495,
+        0.929882742,
+        0.852521753,
+        1.862167804,
+        1.604140019,
+        0.405092926,
+        0.440841356
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              11,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555060,
+      "targets": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 4,
+        "min_accuracy": 0.333333333,
+        "min_correct": 2
+      },
+      "id": 60,
+      "n": 6,
+      "preds": [
+        2.318751483,
+        0.907288276,
+        0.345550575,
+        -0.291670343,
+        0.445217716,
+        0.688568872
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555061,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.285714286,
+        "max_accuracy": 0.857142857,
+        "max_correct": 6,
+        "min_accuracy": 0.571428571,
+        "min_correct": 4
+      },
+      "id": 61,
+      "n": 7,
+      "preds": [
+        -0.234587789,
+        0.463313754,
+        2.18673384,
+        -0.497787966,
+        -0.229353064,
+        0.082964027,
+        0.797577521
+      ],
+      "replays": [
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.571428571,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.571428597
+        },
+        {
+          "abs_error": 9e-09,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.857142857,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.857142866
+        }
+      ],
+      "seed": 555062,
+      "targets": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.375,
+        "max_accuracy": 0.875,
+        "max_correct": 7,
+        "min_accuracy": 0.5,
+        "min_correct": 4
+      },
+      "id": 62,
+      "n": 8,
+      "preds": [
+        0.526476474,
+        0.771181631,
+        -0.998871873,
+        0.329479421,
+        0.118942813,
+        -1.442657939,
+        1.28493655,
+        0.365597013
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.875,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.875
+        }
+      ],
+      "seed": 555063,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.888888889,
+        "max_correct": 8,
+        "min_accuracy": 0.555555556,
+        "min_correct": 5
+      },
+      "id": 63,
+      "n": 9,
+      "preds": [
+        -1.474034734,
+        0.301987971,
+        -1.757945844,
+        1.36830979,
+        0.373959516,
+        0.849010886,
+        0.930987902,
+        0.40215292,
+        0.195504591
+      ],
+      "replays": [
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.555555556,
+          "schedule": [
+            [
+              0,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.555555582
+        },
+        {
+          "abs_error": 7e-09,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.888888889,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.888888896
+        }
+      ],
+      "seed": 555064,
+      "targets": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.3,
+        "max_accuracy": 0.6,
+        "max_correct": 6,
+        "min_accuracy": 0.3,
+        "min_correct": 3
+      },
+      "id": 64,
+      "n": 10,
+      "preds": [
+        1.908812271,
+        1.443942659,
+        0.344307298,
+        -1.974491528,
+        -1.635367521,
+        0.22290658,
+        -1.584959235,
+        0.342387315,
+        -1.853252586,
+        2.436039549
+      ],
+      "replays": [
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.3,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.300000012
+        },
+        {
+          "abs_error": 2.4e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.6,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.600000024
+        }
+      ],
+      "seed": 555065,
+      "targets": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.272727273,
+        "max_accuracy": 0.636363636,
+        "max_correct": 7,
+        "min_accuracy": 0.363636364,
+        "min_correct": 4
+      },
+      "id": 65,
+      "n": 11,
+      "preds": [
+        0.852592855,
+        -1.872356409,
+        0.749488613,
+        0.392082168,
+        0.236882251,
+        0.473923669,
+        0.190057192,
+        0.331601698,
+        0.694830949,
+        0.17610715,
+        0.469331459
+      ],
+      "replays": [
+        {
+          "abs_error": 1.1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.363636364,
+          "schedule": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.363636374
+        },
+        {
+          "abs_error": 1.1e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.636363636,
+          "schedule": [
+            [
+              0,
+              10
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.636363626
+        }
+      ],
+      "seed": 555066,
+      "targets": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.583333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 8,
+        "min_accuracy": 0.083333333,
+        "min_correct": 1
+      },
+      "id": 66,
+      "n": 12,
+      "preds": [
+        0.436461545,
+        -0.897136211,
+        0.134054682,
+        2.477812977,
+        0.210871957,
+        0.369000844,
+        0.123648736,
+        -0.847157277,
+        0.076727423,
+        -1.384897768,
+        0.285473762,
+        0.621768801
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.083333333,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.083333336
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555067,
+      "targets": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.166666667,
+        "max_accuracy": 0.666666667,
+        "max_correct": 4,
+        "min_accuracy": 0.5,
+        "min_correct": 3
+      },
+      "id": 67,
+      "n": 6,
+      "preds": [
+        0.86985706,
+        -1.737981866,
+        0.064337582,
+        0.748145775,
+        0.865737346,
+        1.349408745
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555068,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.428571429,
+        "max_accuracy": 1.0,
+        "max_correct": 7,
+        "min_accuracy": 0.571428571,
+        "min_correct": 4
+      },
+      "id": 68,
+      "n": 7,
+      "preds": [
+        0.051842372,
+        1.14895626,
+        -1.170448856,
+        0.102755412,
+        0.464064938,
+        0.304827871,
+        0.309064407
+      ],
+      "replays": [
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.571428571,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.571428597
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 1.0,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 1.0
+        }
+      ],
+      "seed": 555069,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.375,
+        "max_accuracy": 0.75,
+        "max_correct": 6,
+        "min_accuracy": 0.375,
+        "min_correct": 3
+      },
+      "id": 69,
+      "n": 8,
+      "preds": [
+        -1.907939583,
+        0.268809272,
+        0.24197842,
+        2.205395468,
+        -0.964846324,
+        2.420002751,
+        0.186498436,
+        0.413820905
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.375,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.375
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.75,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.75
+        }
+      ],
+      "seed": 555070,
+      "targets": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.222222222,
+        "max_accuracy": 0.555555556,
+        "max_correct": 5,
+        "min_accuracy": 0.333333333,
+        "min_correct": 3
+      },
+      "id": 70,
+      "n": 9,
+      "preds": [
+        0.705524531,
+        -1.338981705,
+        -1.780422887,
+        0.667688865,
+        0.377273032,
+        0.451886001,
+        0.285802388,
+        0.744799893,
+        0.029128393
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.555555556,
+          "schedule": [
+            [
+              0,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.555555582
+        }
+      ],
+      "seed": 555071,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.4,
+        "max_accuracy": 0.7,
+        "max_correct": 7,
+        "min_accuracy": 0.3,
+        "min_correct": 3
+      },
+      "id": 71,
+      "n": 10,
+      "preds": [
+        0.356045823,
+        1.442437021,
+        -1.657854142,
+        -1.775561069,
+        0.105082643,
+        -0.124542669,
+        0.432029446,
+        0.085541697,
+        0.95550453,
+        -1.290242613
+      ],
+      "replays": [
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.3,
+          "schedule": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.300000012
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.7,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.699999988
+        }
+      ],
+      "seed": 555072,
+      "targets": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.272727273,
+        "max_accuracy": 0.727272727,
+        "max_correct": 8,
+        "min_accuracy": 0.454545455,
+        "min_correct": 5
+      },
+      "id": 72,
+      "n": 11,
+      "preds": [
+        -1.76592805,
+        0.404330879,
+        0.195350032,
+        0.582260587,
+        -1.596660783,
+        0.927707974,
+        2.413920577,
+        0.407255054,
+        -1.891455809,
+        2.023394191,
+        0.877545946
+      ],
+      "replays": [
+        {
+          "abs_error": 1.4e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.454545455,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.454545468
+        },
+        {
+          "abs_error": 2.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.727272727,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.727272749
+        }
+      ],
+      "seed": 555073,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 8,
+        "min_accuracy": 0.333333333,
+        "min_correct": 4
+      },
+      "id": 73,
+      "n": 12,
+      "preds": [
+        0.825452875,
+        1.813140767,
+        -1.523350504,
+        0.27939534,
+        0.302744081,
+        0.183648539,
+        0.806120387,
+        0.902544129,
+        -0.366926463,
+        0.101233067,
+        1.141746497,
+        -0.768090044
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555074,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 4,
+        "min_accuracy": 0.333333333,
+        "min_correct": 2
+      },
+      "id": 74,
+      "n": 6,
+      "preds": [
+        1.310079625,
+        -1.751696973,
+        0.111665251,
+        -0.191288736,
+        0.134533783,
+        0.649664196
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555075,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.142857143,
+        "max_accuracy": 0.714285714,
+        "max_correct": 5,
+        "min_accuracy": 0.571428571,
+        "min_correct": 4
+      },
+      "id": 75,
+      "n": 7,
+      "preds": [
+        0.616028025,
+        -0.298268942,
+        0.855440166,
+        0.378765145,
+        0.215788872,
+        0.562984495,
+        0.768921087
+      ],
+      "replays": [
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.571428571,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.571428597
+        },
+        {
+          "abs_error": 1.7e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.714285714,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.714285731
+        }
+      ],
+      "seed": 555076,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.625,
+        "max_accuracy": 0.875,
+        "max_correct": 7,
+        "min_accuracy": 0.25,
+        "min_correct": 2
+      },
+      "id": 76,
+      "n": 8,
+      "preds": [
+        0.156966842,
+        0.258618575,
+        0.140209913,
+        -1.150569783,
+        0.446953976,
+        0.32667671,
+        -0.325574278,
+        0.446513256
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.25,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.25
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.875,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.875
+        }
+      ],
+      "seed": 555077,
+      "targets": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.444444444,
+        "max_accuracy": 0.555555556,
+        "max_correct": 5,
+        "min_accuracy": 0.111111111,
+        "min_correct": 1
+      },
+      "id": 77,
+      "n": 9,
+      "preds": [
+        1.103704558,
+        0.079311415,
+        0.332453873,
+        -0.447516638,
+        -1.337884985,
+        0.570085271,
+        0.380937048,
+        -0.666484844,
+        0.153309619
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.111111111,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.111111112
+        },
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.555555556,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.555555582
+        }
+      ],
+      "seed": 555078,
+      "targets": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.4,
+        "max_accuracy": 0.7,
+        "max_correct": 7,
+        "min_accuracy": 0.3,
+        "min_correct": 3
+      },
+      "id": 78,
+      "n": 10,
+      "preds": [
+        0.806227415,
+        0.346112866,
+        0.230053174,
+        0.841866821,
+        -0.986187464,
+        -0.992647626,
+        0.448171512,
+        0.170955153,
+        -1.271384976,
+        0.180989836
+      ],
+      "replays": [
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.3,
+          "schedule": [
+            [
+              0,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.300000012
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.7,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.699999988
+        }
+      ],
+      "seed": 555079,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.454545455,
+        "max_accuracy": 0.727272727,
+        "max_correct": 8,
+        "min_accuracy": 0.272727273,
+        "min_correct": 3
+      },
+      "id": 79,
+      "n": 11,
+      "preds": [
+        -1.300626433,
+        0.754067073,
+        0.402454849,
+        0.141778627,
+        0.977368795,
+        0.894679753,
+        0.091544418,
+        0.535344325,
+        0.360463576,
+        2.431333269,
+        0.395625748
+      ],
+      "replays": [
+        {
+          "abs_error": 8e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.272727273,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              10
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.272727281
+        },
+        {
+          "abs_error": 2.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.727272727,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.727272749
+        }
+      ],
+      "seed": 555080,
+      "targets": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.166666667,
+        "max_accuracy": 0.416666667,
+        "max_correct": 5,
+        "min_accuracy": 0.25,
+        "min_correct": 3
+      },
+      "id": 80,
+      "n": 12,
+      "preds": [
+        0.021430626,
+        -2.400943739,
+        -1.03035958,
+        -1.417675266,
+        -0.300023797,
+        1.540851588,
+        0.160425139,
+        0.196109495,
+        0.091996918,
+        0.417431651,
+        0.763879619,
+        0.594126762
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.25,
+          "schedule": [
+            [
+              0,
+              7
+            ],
+            [
+              7,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.25
+        },
+        {
+          "abs_error": 1e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.416666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.416666657
+        }
+      ],
+      "seed": 555081,
+      "targets": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.166666667,
+        "max_accuracy": 0.833333333,
+        "max_correct": 5,
+        "min_accuracy": 0.666666667,
+        "min_correct": 4
+      },
+      "id": 81,
+      "n": 6,
+      "preds": [
+        -1.411111924,
+        0.811282161,
+        0.281777762,
+        -1.183282265,
+        -1.041695968,
+        0.87670139
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.833333333,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.833333313
+        }
+      ],
+      "seed": 555082,
+      "targets": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.285714286,
+        "max_accuracy": 0.857142857,
+        "max_correct": 6,
+        "min_accuracy": 0.571428571,
+        "min_correct": 4
+      },
+      "id": 82,
+      "n": 7,
+      "preds": [
+        0.810602423,
+        -1.423586671,
+        0.080188663,
+        0.673177515,
+        0.089174788,
+        0.063799779,
+        0.62756623
+      ],
+      "replays": [
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.571428571,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.571428597
+        },
+        {
+          "abs_error": 9e-09,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.857142857,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.857142866
+        }
+      ],
+      "seed": 555083,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.75,
+        "max_correct": 6,
+        "min_accuracy": 0.25,
+        "min_correct": 2
+      },
+      "id": 83,
+      "n": 8,
+      "preds": [
+        -1.166709687,
+        0.359410959,
+        0.182559172,
+        -0.129669917,
+        1.162332512,
+        0.076464255,
+        0.099371924,
+        -1.390139159
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.25,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.25
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.75,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.75
+        }
+      ],
+      "seed": 555084,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.444444444,
+        "max_accuracy": 0.666666667,
+        "max_correct": 6,
+        "min_accuracy": 0.222222222,
+        "min_correct": 2
+      },
+      "id": 84,
+      "n": 9,
+      "preds": [
+        0.259855867,
+        -0.422012929,
+        0.120162638,
+        -1.421749557,
+        0.658087062,
+        0.296244703,
+        0.893005737,
+        2.286684556,
+        0.418028469
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.222222222,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.222222224
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555085,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.4,
+        "max_accuracy": 0.7,
+        "max_correct": 7,
+        "min_accuracy": 0.3,
+        "min_correct": 3
+      },
+      "id": 85,
+      "n": 10,
+      "preds": [
+        0.137501043,
+        0.256812201,
+        2.461723593,
+        0.091649291,
+        0.886097671,
+        -2.49073715,
+        0.24849461,
+        -0.814583886,
+        0.68761306,
+        -0.287410143
+      ],
+      "replays": [
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.3,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.300000012
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.7,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.699999988
+        }
+      ],
+      "seed": 555086,
+      "targets": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.181818182,
+        "max_accuracy": 0.909090909,
+        "max_correct": 10,
+        "min_accuracy": 0.727272727,
+        "min_correct": 8
+      },
+      "id": 86,
+      "n": 11,
+      "preds": [
+        0.569300097,
+        0.747808098,
+        0.051532247,
+        1.704666423,
+        -0.567601178,
+        -1.487048119,
+        -0.101231135,
+        -0.784231868,
+        0.629915716,
+        0.079335875,
+        0.144283499
+      ],
+      "replays": [
+        {
+          "abs_error": 2.2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.727272727,
+          "schedule": [
+            [
+              0,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.727272749
+        },
+        {
+          "abs_error": 2.7e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.909090909,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.909090936
+        }
+      ],
+      "seed": 555087,
+      "targets": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.666666667,
+        "max_correct": 8,
+        "min_accuracy": 0.333333333,
+        "min_correct": 4
+      },
+      "id": 87,
+      "n": 12,
+      "preds": [
+        -0.699749169,
+        0.182689173,
+        0.586180241,
+        -0.879253721,
+        0.341308157,
+        0.150522241,
+        -0.603726616,
+        1.365836915,
+        0.81199341,
+        0.316561055,
+        -0.564132771,
+        0.558441085
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555088,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.666666667,
+        "max_correct": 4,
+        "min_accuracy": 0.166666667,
+        "min_correct": 1
+      },
+      "id": 88,
+      "n": 6,
+      "preds": [
+        0.402238276,
+        0.368285448,
+        -0.66758803,
+        -0.435746785,
+        -1.761738017,
+        0.30955067
+      ],
+      "replays": [
+        {
+          "abs_error": 5e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.166666667,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.166666672
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.666666667,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.666666687
+        }
+      ],
+      "seed": 555089,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.285714286,
+        "max_accuracy": 0.428571429,
+        "max_correct": 3,
+        "min_accuracy": 0.142857143,
+        "min_correct": 1
+      },
+      "id": 89,
+      "n": 7,
+      "preds": [
+        0.40875506,
+        0.414957491,
+        -1.657311249,
+        0.683208615,
+        1.912180823,
+        0.948190621,
+        0.305765219
+      ],
+      "replays": [
+        {
+          "abs_error": 6e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.142857143,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.142857149
+        },
+        {
+          "abs_error": 4e-09,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.428571429,
+          "schedule": [
+            [
+              0,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.428571433
+        }
+      ],
+      "seed": 555090,
+      "targets": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.375,
+        "max_accuracy": 0.625,
+        "max_correct": 5,
+        "min_accuracy": 0.25,
+        "min_correct": 2
+      },
+      "id": 90,
+      "n": 8,
+      "preds": [
+        0.605847896,
+        -0.590608182,
+        0.144197076,
+        0.365326765,
+        1.300449361,
+        0.296770555,
+        0.890375013,
+        -1.527755586
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.25,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.25
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.625,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.625
+        }
+      ],
+      "seed": 555091,
+      "targets": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.555555556,
+        "max_correct": 5,
+        "min_accuracy": 0.222222222,
+        "min_correct": 2
+      },
+      "id": 91,
+      "n": 9,
+      "preds": [
+        0.143879727,
+        2.469104977,
+        0.237648255,
+        2.204030356,
+        0.075932403,
+        0.797821204,
+        0.736296628,
+        0.874194021,
+        -0.579819915
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.222222222,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.222222224
+        },
+        {
+          "abs_error": 2.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.555555556,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.555555582
+        }
+      ],
+      "seed": 555092,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.3,
+        "max_accuracy": 0.7,
+        "max_correct": 7,
+        "min_accuracy": 0.4,
+        "min_correct": 4
+      },
+      "id": 92,
+      "n": 10,
+      "preds": [
+        0.329496332,
+        0.177856631,
+        -1.078747041,
+        0.042189163,
+        0.150093324,
+        0.837161572,
+        0.250455824,
+        -2.358055979,
+        -1.104414472,
+        0.696330155
+      ],
+      "replays": [
+        {
+          "abs_error": 6e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.4,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.400000006
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.7,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.699999988
+        }
+      ],
+      "seed": 555093,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.181818182,
+        "max_accuracy": 0.545454545,
+        "max_correct": 6,
+        "min_accuracy": 0.363636364,
+        "min_correct": 4
+      },
+      "id": 93,
+      "n": 11,
+      "preds": [
+        0.269234471,
+        0.661055982,
+        1.566515691,
+        0.637083582,
+        -0.747297929,
+        2.000242009,
+        2.256304538,
+        2.14458583,
+        -1.142279095,
+        -0.923047878,
+        0.161370393
+      ],
+      "replays": [
+        {
+          "abs_error": 1.1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.363636364,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.363636374
+        },
+        {
+          "abs_error": 1.6e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.545454545,
+          "schedule": [
+            [
+              0,
+              10
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "torchmetrics_accuracy": 0.545454562
+        }
+      ],
+      "seed": 555094,
+      "targets": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.25,
+        "max_accuracy": 0.583333333,
+        "max_correct": 7,
+        "min_accuracy": 0.333333333,
+        "min_correct": 4
+      },
+      "id": 94,
+      "n": 12,
+      "preds": [
+        0.478081748,
+        -0.846968279,
+        0.399224306,
+        0.77061892,
+        1.8484687,
+        0.254869095,
+        1.213141145,
+        2.005726148,
+        1.430968532,
+        0.529615318,
+        0.670889085,
+        1.234107594
+      ],
+      "replays": [
+        {
+          "abs_error": 1e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.333333333,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.333333343
+        },
+        {
+          "abs_error": 2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.583333333,
+          "schedule": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "torchmetrics_accuracy": 0.583333313
+        }
+      ],
+      "seed": 555095,
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.333333333,
+        "max_accuracy": 0.5,
+        "max_correct": 3,
+        "min_accuracy": 0.166666667,
+        "min_correct": 1
+      },
+      "id": 95,
+      "n": 6,
+      "preds": [
+        -0.917444576,
+        0.443011507,
+        0.449515939,
+        0.596269532,
+        0.170124764,
+        0.652068895
+      ],
+      "replays": [
+        {
+          "abs_error": 5e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.166666667,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.166666672
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              6
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        }
+      ],
+      "seed": 555096,
+      "targets": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.714285714,
+        "max_accuracy": 0.714285714,
+        "max_correct": 5,
+        "min_accuracy": 0.0,
+        "min_correct": 0
+      },
+      "id": 96,
+      "n": 7,
+      "preds": [
+        0.139091864,
+        0.392162695,
+        -0.860439119,
+        0.456705388,
+        0.31523674,
+        -1.501068809,
+        0.218617471
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.0,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.0
+        },
+        {
+          "abs_error": 1.7e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.714285714,
+          "schedule": [
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "torchmetrics_accuracy": 0.714285731
+        }
+      ],
+      "seed": 555097,
+      "targets": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 1.0,
+        "max_correct": 8,
+        "min_accuracy": 0.5,
+        "min_correct": 4
+      },
+      "id": 97,
+      "n": 8,
+      "preds": [
+        0.260717004,
+        0.65325008,
+        -1.356829862,
+        0.895397847,
+        0.343568507,
+        0.072380966,
+        0.299492322,
+        0.963433186
+      ],
+      "replays": [
+        {
+          "abs_error": 0.0,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.5,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 0.5
+        },
+        {
+          "abs_error": 0.0,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 1.0,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          "torchmetrics_accuracy": 1.0
+        }
+      ],
+      "seed": 555098,
+      "targets": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.555555556,
+        "max_accuracy": 0.777777778,
+        "max_correct": 7,
+        "min_accuracy": 0.222222222,
+        "min_correct": 2
+      },
+      "id": 98,
+      "n": 9,
+      "preds": [
+        0.126511288,
+        -1.251123663,
+        1.794718846,
+        0.11655994,
+        0.361424289,
+        -1.141848569,
+        0.47758936,
+        0.082887779,
+        -1.702911279
+      ],
+      "replays": [
+        {
+          "abs_error": 2e-09,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.222222222,
+          "schedule": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.222222224
+        },
+        {
+          "abs_error": 1.3e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.777777778,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "torchmetrics_accuracy": 0.777777791
+        }
+      ],
+      "seed": 555099,
+      "targets": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "exact_bounds": {
+        "accuracy_range": 0.5,
+        "max_accuracy": 0.8,
+        "max_correct": 8,
+        "min_accuracy": 0.3,
+        "min_correct": 3
+      },
+      "id": 99,
+      "n": 10,
+      "preds": [
+        -1.244002577,
+        0.163224026,
+        0.096768292,
+        0.413843748,
+        1.301863691,
+        0.038469609,
+        0.736445176,
+        -1.212623275,
+        0.211799598,
+        2.176267479
+      ],
+      "replays": [
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "min",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.3,
+          "schedule": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.300000012
+        },
+        {
+          "abs_error": 1.2e-08,
+          "extremum": "max",
+          "matches_within_tolerance": true,
+          "predicted_accuracy": 0.8,
+          "schedule": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "torchmetrics_accuracy": 0.800000012
+        }
+      ],
+      "seed": 555100,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "datasets_with_positive_exact_range": 100,
+  "max_abs_error": 2.7e-08,
+  "metric": "BinaryAccuracy",
+  "num_datasets": 100,
+  "scores_checked": 200,
+  "scores_matching_within_1e-6": 200,
+  "suite": "extremal_schedule_native_replay",
+  "tolerance": 1e-06,
+  "torchmetrics_version": "1.8.2"
+}

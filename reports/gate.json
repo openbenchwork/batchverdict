@@ -1,0 +1,245 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "pytest tests/issue_2195 produces BinaryAUROC difference >=0.25 between two batch schedules using identical ordered predictions on pinned affected TorchMetrics release.",
+      "id": "S1",
+      "observed": {
+        "auroc_difference": 1.0,
+        "experiment_returncode": 0,
+        "identical_ordered_predictions": true,
+        "pytest_returncode": 0,
+        "pytest_stdout_tail": [
+          "...                                                                      [100%]",
+          "3 passed in <time>s"
+        ],
+        "single_batch_auroc": 1.0,
+        "split_batch_auroc": 0.0,
+        "torchmetrics_version": "1.8.2"
+      },
+      "passed": true,
+      "threshold": "pytest -q tests/issue_2195 exit 0; BinaryAUROC difference >= 0.25; torchmetrics==1.8.2"
+    },
+    {
+      "description": "bounds.json exact agreement between dynamic programming and exhaustive enumeration of all permitted contiguous partitions for accuracy and paired accuracy differences across 100 deterministic datasets of 6\u201312 samples.",
+      "id": "S2",
+      "observed": {
+        "accuracy_mismatches": 0,
+        "all_exact_match": true,
+        "analytic_vs_torchmetrics_interval_mismatches": 0,
+        "experiment_returncode": 0,
+        "float_exact_value_mismatches": 0,
+        "max_abs_accuracy_difference": 0.0,
+        "max_abs_paired_difference": 0.0,
+        "n_values": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "num_datasets": 100,
+        "paired_difference_mismatches": 0,
+        "partitions_enumerated_total": 56992,
+        "torchmetrics_version": "1.8.2"
+      },
+      "passed": true,
+      "threshold": "100 datasets with n in 6..12; 0 mismatches for accuracy and paired difference; 0 analytic-vs-TorchMetrics interval mismatches; exact equality"
+    },
+    {
+      "description": "replay extremal schedules from 100 additional datasets through actual TorchMetrics; all 200 scores match predicted within 1e-6.",
+      "id": "S3",
+      "observed": {
+        "datasets_with_positive_exact_range": 100,
+        "experiment_returncode": 0,
+        "max_abs_error": 2.7e-08,
+        "num_datasets": 100,
+        "scores_checked": 200,
+        "scores_matching_within_1e-6": 200,
+        "tolerance": 1e-06,
+        "torchmetrics_version": "1.8.2"
+      },
+      "passed": true,
+      "threshold": "100 datasets; 200/200 scores with abs error <= 1e-6"
+    },
+    {
+      "description": "on 30 independently seeded ambiguous paired fixtures, >=20 cases where winning model changes under a shared legal batch schedule; both schedules replay successfully in TorchMetrics.",
+      "id": "S4",
+      "observed": {
+        "experiment_returncode": 0,
+        "fixture_seeds": [
+          20261227,
+          20269146,
+          20277065,
+          20284984,
+          20292903,
+          20300822,
+          20308741,
+          20316660,
+          20324579,
+          20332498,
+          20340417,
+          20348336,
+          20356255,
+          20364174,
+          20372093,
+          20380012,
+          20387931,
+          20395850,
+          20403769,
+          20411688,
+          20419607,
+          20427526,
+          20435445,
+          20443364,
+          20451283,
+          20459202,
+          20467121,
+          20475040,
+          20482959,
+          20490878
+        ],
+        "max_abs_replay_error": 2.6e-08,
+        "n_fixtures": 30,
+        "replay_success_cases": 30,
+        "reversal_cases": 30,
+        "shared_schedule_cases": 30,
+        "tolerance": 1e-06,
+        "torchmetrics_version": "1.8.2",
+        "unshared_schedule_witnesses": 0
+      },
+      "passed": true,
+      "threshold": "30 fixtures; >=20 strict winner reversals; both schedules replay for both models within 1e-6; all reversal witnesses share one schedule across models"
+    },
+    {
+      "description": "across 100 declared-logit cases + 100 probability controls, explicit preprocessing leaves accuracy variation <=1e-6 across 20 schedules per case; zero false instability findings on probability controls.",
+      "id": "S5",
+      "observed": {
+        "all_cases": 200,
+        "all_per_case_predictions_match": true,
+        "experiment_returncode": 0,
+        "false_instability_findings_on_probability_controls": 0,
+        "logit_cases": 100,
+        "max_schedules_tested_per_case": 20,
+        "max_variation_all_cases": 0.0,
+        "max_variation_logit_cases": 0.0,
+        "max_variation_probability_controls": 0.0,
+        "min_schedules_tested_per_case": 20,
+        "pre_fix_unstable_logit_cases": 100,
+        "probability_controls": 100,
+        "torchmetrics_version": "1.8.2"
+      },
+      "passed": true,
+      "threshold": "100 logit cases + 100 controls; 20 schedules each; max variation <= 1e-6; 0 false instability findings on probability controls"
+    }
+  ],
+  "environment": {
+    "numpy": "2.2.6",
+    "python": "3.12",
+    "torch": "2.14.0+cpu",
+    "torchmetrics": "1.8.2"
+  },
+  "gate_passed": true,
+  "gate_preregistration": "GATE.md",
+  "generated_by": "experiments/check_gate.py",
+  "kill_criteria": [
+    {
+      "description": "exhaustive enumeration contradicts bounds",
+      "id": "K1",
+      "observed": {
+        "analytic_vs_torchmetrics_interval_mismatches": 0,
+        "dp_vs_exhaustive_accuracy_mismatches": 0,
+        "dp_vs_exhaustive_paired_difference_mismatches": 0,
+        "float_exact_value_mismatches": 0,
+        "max_abs_accuracy_difference": 0.0,
+        "max_abs_paired_difference": 0.0
+      },
+      "triggered": false
+    },
+    {
+      "description": "paired winner reversal requires different schedules for two models",
+      "id": "K2",
+      "observed": {
+        "requires_different_schedules": false,
+        "reversal_cases": 30,
+        "shared_schedule_cases": 30,
+        "unshared_schedule_witnesses": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "project reduces to duplicate of metric-diff's diagnosis functionality",
+      "id": "K3",
+      "observed": {
+        "batchverdict_unique_capabilities_present": {
+          "exact_contiguous_partition_bounds": true,
+          "explicit_preprocessing_stabilization": true,
+          "shared_schedule_paired_reversal_witnesses": true
+        },
+        "metric_diff_adjacent_batch_diagnostics_present": true,
+        "metric_diff_equivalent_capability_present": {
+          "exact_contiguous_partition_bounds_api": false,
+          "explicit_preprocessing_stabilization_api": false,
+          "shared_schedule_paired_reversal_witness_api": false
+        },
+        "metric_diff_version_probed": "0.2.0a1"
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "project": "batchverdict",
+  "runs": {
+    "s1_issue_2195": {
+      "command": "python experiments/run_issue_2195.py",
+      "returncode": 0,
+      "stderr_tail": [],
+      "stdout_tail": [
+        "issue #2195: AUROC difference = 1.000000"
+      ]
+    },
+    "s1_pytest": {
+      "command": "python -m pytest -q tests/issue_2195",
+      "returncode": 0,
+      "stderr_tail": [],
+      "stdout_tail": [
+        "...                                                                      [100%]",
+        "3 passed in <time>s"
+      ]
+    },
+    "s2_bounds": {
+      "command": "python experiments/run_bounds.py",
+      "returncode": 0,
+      "stderr_tail": [],
+      "stdout_tail": [
+        "bounds: 100 datasets, 56992 partitions enumerated, accuracy mismatches=0, paired mismatches=0, interval parity mismatches=0"
+      ]
+    },
+    "s3_replay": {
+      "command": "python experiments/run_replay.py",
+      "returncode": 0,
+      "stderr_tail": [],
+      "stdout_tail": [
+        "replay: 200/200 scores match within 1e-06, max error=2.709e-08, varying datasets=100"
+      ]
+    },
+    "s4_reversals": {
+      "command": "python experiments/run_reversals.py",
+      "returncode": 0,
+      "stderr_tail": [],
+      "stdout_tail": [
+        "reversals: 30/30 fixtures reverse under a shared legal schedule; replay successes=30; unshared witnesses=0"
+      ]
+    },
+    "s5_stabilization": {
+      "command": "python experiments/run_stabilization.py",
+      "returncode": 0,
+      "stderr_tail": [],
+      "stdout_tail": [
+        "stabilization: 100 logit cases + 100 controls; max variation logits=0.000e+00, controls=0.000e+00; false instability findings=0; pre-fix unstable logit cases=100"
+      ]
+    }
+  }
+}

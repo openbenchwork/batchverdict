@@ -1,0 +1,4764 @@
+{
+  "fixture_seeds": [
+    20261227,
+    20269146,
+    20277065,
+    20284984,
+    20292903,
+    20300822,
+    20308741,
+    20316660,
+    20324579,
+    20332498,
+    20340417,
+    20348336,
+    20356255,
+    20364174,
+    20372093,
+    20380012,
+    20387931,
+    20395850,
+    20403769,
+    20411688,
+    20419607,
+    20427526,
+    20435445,
+    20443364,
+    20451283,
+    20459202,
+    20467121,
+    20475040,
+    20482959,
+    20490878
+  ],
+  "fixtures": [
+    {
+      "attempts": 6,
+      "baseline_schedule": [
+        [
+          0,
+          11
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.454545455,
+        "model_b": 0.545454545
+      },
+      "index": 0,
+      "n": 11,
+      "paired_bounds": {
+        "max_diff_correct": 2,
+        "max_difference": 0.181818182,
+        "min_diff_correct": -3,
+        "min_difference": -0.272727273
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.391231051,
+        -1.777726677,
+        0.085487383,
+        0.054565462,
+        0.337930916,
+        0.328248305,
+        2.337182002,
+        2.302188228,
+        -2.183257343,
+        0.061408233,
+        -1.250527913
+      ],
+      "preds_b": [
+        0.271555395,
+        0.165009805,
+        -2.137414002,
+        0.243486311,
+        0.259487279,
+        0.379858537,
+        -0.72210981,
+        0.067728424,
+        0.328117573,
+        0.136560906,
+        0.24084381
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 1.6e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.454545468,
+          "baseline_model_b": 0.545454562,
+          "reversal_model_a": 0.545454562,
+          "reversal_model_b": 0.363636374
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                11
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.545454545,
+        "model_b": 0.363636364
+      },
+      "seed": 20261227,
+      "targets": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          8
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.5,
+        "model_b": 0.25
+      },
+      "index": 1,
+      "n": 8,
+      "paired_bounds": {
+        "max_diff_correct": 5,
+        "max_difference": 0.625,
+        "min_diff_correct": -1,
+        "min_difference": -0.125
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        0.096926188,
+        0.276660067,
+        0.144750996,
+        -1.853597267,
+        0.152248173,
+        0.392290583,
+        -0.679477446,
+        1.771986859
+      ],
+      "preds_b": [
+        0.152377921,
+        0.398388045,
+        0.139753302,
+        0.252410548,
+        0.219592255,
+        1.37136538,
+        2.214551452,
+        0.108043153
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 0.0,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.5,
+          "baseline_model_b": 0.25,
+          "reversal_model_a": 0.375,
+          "reversal_model_b": 0.5
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                7,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                7,
+                8
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.375,
+        "model_b": 0.5
+      },
+      "seed": 20269146,
+      "targets": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          8
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.375,
+        "model_b": 0.75
+      },
+      "index": 2,
+      "n": 8,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.375,
+        "min_diff_correct": -3,
+        "min_difference": -0.375
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        1.66279701,
+        0.380674057,
+        0.090920601,
+        -2.374027155,
+        0.216925082,
+        1.493381313,
+        0.41726325,
+        -1.918231251
+      ],
+      "preds_b": [
+        0.395371604,
+        -2.186486196,
+        -1.451801889,
+        -1.616953644,
+        0.249478668,
+        0.118946094,
+        0.407952091,
+        0.343303363
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 0.0,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.375,
+          "baseline_model_b": 0.75,
+          "reversal_model_a": 0.75,
+          "reversal_model_b": 0.375
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.75,
+        "model_b": 0.375
+      },
+      "seed": 20277065,
+      "targets": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          8
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.5,
+        "model_b": 0.375
+      },
+      "index": 3,
+      "n": 8,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.375,
+        "min_diff_correct": -1,
+        "min_difference": -0.125
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        2.408559673,
+        0.064960479,
+        0.390751553,
+        -1.02985218,
+        0.354911058,
+        0.289612533,
+        1.601674247,
+        1.392702965
+      ],
+      "preds_b": [
+        0.304591855,
+        0.378241321,
+        1.182214862,
+        -1.778852726,
+        1.832408639,
+        2.425698497,
+        0.176086286,
+        -0.171020321
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 0.0,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.5,
+          "baseline_model_b": 0.375,
+          "reversal_model_a": 0.375,
+          "reversal_model_b": 0.5
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                8
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.375,
+        "model_b": 0.5
+      },
+      "seed": 20284984,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          11
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.454545455,
+        "model_b": 0.545454545
+      },
+      "index": 4,
+      "n": 11,
+      "paired_bounds": {
+        "max_diff_correct": 4,
+        "max_difference": 0.363636364,
+        "min_diff_correct": -3,
+        "min_difference": -0.272727273
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        1.179092017,
+        0.363863805,
+        0.199112619,
+        0.379085708,
+        1.566385717,
+        1.181155057,
+        0.065522513,
+        0.269547447,
+        0.341642328,
+        -0.369133422,
+        0.179289198
+      ],
+      "preds_b": [
+        0.33353218,
+        0.150189604,
+        0.343989571,
+        0.087089434,
+        -1.118272673,
+        0.101494796,
+        1.285009505,
+        0.320413337,
+        -1.166195533,
+        -0.753329769,
+        -0.186626803
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 1.6e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.454545468,
+          "baseline_model_b": 0.545454562,
+          "reversal_model_a": 0.636363626,
+          "reversal_model_b": 0.272727281
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                10,
+                11
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.636363636,
+        "model_b": 0.272727273
+      },
+      "seed": 20292903,
+      "targets": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "attempts": 2,
+      "baseline_schedule": [
+        [
+          0,
+          11
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.454545455,
+        "model_b": 0.272727273
+      },
+      "index": 5,
+      "n": 11,
+      "paired_bounds": {
+        "max_diff_correct": 2,
+        "max_difference": 0.181818182,
+        "min_diff_correct": -6,
+        "min_difference": -0.545454545
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        0.403170624,
+        -1.823378146,
+        0.213109611,
+        1.746260303,
+        1.405075083,
+        0.292851199,
+        0.173791302,
+        0.167096602,
+        0.056901447,
+        0.321124095,
+        0.1485016
+      ],
+      "preds_b": [
+        0.212014325,
+        0.166408034,
+        0.101758261,
+        0.296803302,
+        0.370184108,
+        0.062324335,
+        0.122233803,
+        0.108626054,
+        0.38512729,
+        0.149887095,
+        -1.189144978
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 2.2e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.454545468,
+          "baseline_model_b": 0.272727281,
+          "reversal_model_a": 0.181818187,
+          "reversal_model_b": 0.727272749
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                9,
+                11
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.181818182,
+        "model_b": 0.727272727
+      },
+      "seed": 20300822,
+      "targets": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          8
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.625,
+        "model_b": 0.25
+      },
+      "index": 6,
+      "n": 8,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.375,
+        "min_diff_correct": -3,
+        "min_difference": -0.375
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        -1.052963335,
+        0.148922671,
+        0.091128424,
+        0.242790651,
+        0.109925308,
+        -0.392915904,
+        -1.910651313,
+        0.153824754
+      ],
+      "preds_b": [
+        2.004799224,
+        -1.906056364,
+        0.362181061,
+        0.356222565,
+        -0.512126899,
+        0.177630007,
+        0.099084094,
+        0.092276451
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 0.0,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.625,
+          "baseline_model_b": 0.25,
+          "reversal_model_a": 0.375,
+          "reversal_model_b": 0.75
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                8
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.375,
+        "model_b": 0.75
+      },
+      "seed": 20308741,
+      "targets": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          12
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.416666667,
+        "model_b": 0.583333333
+      },
+      "index": 7,
+      "n": 12,
+      "paired_bounds": {
+        "max_diff_correct": 1,
+        "max_difference": 0.083333333,
+        "min_diff_correct": -4,
+        "min_difference": -0.333333333
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.148844329,
+        -2.130889422,
+        -1.364920447,
+        0.249157586,
+        -0.877241594,
+        0.157043559,
+        -0.330722064,
+        1.614783676,
+        0.323115298,
+        0.323695878,
+        0.12396672,
+        0.419059605
+      ],
+      "preds_b": [
+        0.229247578,
+        0.060257812,
+        -1.577101841,
+        0.09385131,
+        -0.468562309,
+        1.2300397,
+        0.291131633,
+        -2.470787993,
+        0.330030879,
+        0.154103442,
+        -1.601773243,
+        0.078419584
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 2e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.416666657,
+          "baseline_model_b": 0.583333313,
+          "reversal_model_a": 0.583333313,
+          "reversal_model_b": 0.5
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                12
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                11,
+                12
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.583333333,
+        "model_b": 0.5
+      },
+      "seed": 20316660,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "attempts": 3,
+      "baseline_schedule": [
+        [
+          0,
+          9
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.555555556,
+        "model_b": 0.333333333
+      },
+      "index": 8,
+      "n": 9,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.333333333,
+        "min_diff_correct": -1,
+        "min_difference": -0.111111111
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        2.491673293,
+        0.157729547,
+        0.22563641,
+        0.101119831,
+        0.369783867,
+        0.179862192,
+        -0.991468641,
+        0.258155802,
+        0.410610121
+      ],
+      "preds_b": [
+        0.416609517,
+        -1.51480907,
+        0.308034874,
+        0.164634307,
+        0.103566257,
+        0.23628884,
+        0.225315085,
+        0.256140961,
+        0.06379758
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 2.6e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.555555582,
+          "baseline_model_b": 0.333333343,
+          "reversal_model_a": 0.555555582,
+          "reversal_model_b": 0.666666687
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                9
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                9
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                9
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                9
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.555555556,
+        "model_b": 0.666666667
+      },
+      "seed": 20324579,
+      "targets": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "attempts": 4,
+      "baseline_schedule": [
+        [
+          0,
+          12
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.416666667,
+        "model_b": 0.333333333
+      },
+      "index": 9,
+      "n": 12,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.25,
+        "min_diff_correct": -8,
+        "min_difference": -0.666666667
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        0.366556124,
+        -1.863078928,
+        0.285413921,
+        0.249954447,
+        2.189996874,
+        2.379089286,
+        1.600979296,
+        0.163121772,
+        -1.307779732,
+        0.074060213,
+        0.346501882,
+        0.413027906
+      ],
+      "preds_b": [
+        -1.737989555,
+        0.187885611,
+        -2.363087263,
+        0.348444659,
+        0.08477719,
+        1.200550598,
+        0.207616891,
+        0.102211848,
+        0.266665145,
+        -1.442186347,
+        0.317366561,
+        2.349358809
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 1e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.416666657,
+          "baseline_model_b": 0.333333343,
+          "reversal_model_a": 0.083333336,
+          "reversal_model_b": 0.75
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                12
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                9,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                9,
+                12
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.083333333,
+        "model_b": 0.75
+      },
+      "seed": 20332498,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.9,
+        "model_b": 0.5
+      },
+      "index": 10,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 4,
+        "max_difference": 0.4,
+        "min_diff_correct": -1,
+        "min_difference": -0.1
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        -0.325820489,
+        0.339613334,
+        2.431873294,
+        0.146832781,
+        0.312198918,
+        0.339577041,
+        -1.610524226,
+        0.393422488,
+        -0.474876332,
+        -2.281079924
+      ],
+      "preds_b": [
+        0.332074575,
+        0.214802321,
+        0.36118291,
+        0.342618617,
+        0.252621207,
+        0.090814177,
+        0.289719687,
+        0.216463289,
+        0.162978227,
+        0.178884004
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 2.4e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.899999976,
+          "baseline_model_b": 0.5,
+          "reversal_model_a": 0.400000006,
+          "reversal_model_b": 0.5
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.4,
+        "model_b": 0.5
+      },
+      "seed": 20340417,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "attempts": 2,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.5,
+        "model_b": 0.3
+      },
+      "index": 11,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 2,
+        "max_difference": 0.2,
+        "min_diff_correct": -5,
+        "min_difference": -0.5
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        -1.497296226,
+        0.116869644,
+        0.417405568,
+        -2.202758502,
+        2.050700024,
+        1.255111872,
+        0.078544211,
+        1.163214166,
+        -1.594142825,
+        1.474119771
+      ],
+      "preds_b": [
+        0.2219071,
+        0.092645369,
+        1.650123269,
+        -1.170670289,
+        0.262613613,
+        0.241175086,
+        0.363375489,
+        1.928182733,
+        0.163908825,
+        2.492853814
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 1.2e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.5,
+          "baseline_model_b": 0.300000012,
+          "reversal_model_a": 0.300000012,
+          "reversal_model_b": 0.800000012
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.3,
+        "model_b": 0.8
+      },
+      "seed": 20348336,
+      "targets": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.4,
+        "model_b": 0.2
+      },
+      "index": 12,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 2,
+        "max_difference": 0.2,
+        "min_diff_correct": -5,
+        "min_difference": -0.5
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        0.219333847,
+        0.269676812,
+        1.584999486,
+        -1.268927613,
+        0.095138049,
+        0.368349883,
+        0.19933669,
+        1.863150804,
+        0.367262945,
+        0.194550095
+      ],
+      "preds_b": [
+        -0.862759887,
+        0.33823009,
+        0.171914234,
+        0.139254643,
+        0.182027872,
+        0.352238934,
+        0.338470943,
+        0.334024142,
+        0.41341259,
+        0.317977405
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 1.2e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.400000006,
+          "baseline_model_b": 0.200000003,
+          "reversal_model_a": 0.200000003,
+          "reversal_model_b": 0.699999988
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.2,
+        "model_b": 0.7
+      },
+      "seed": 20356255,
+      "targets": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          12
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.416666667,
+        "model_b": 0.5
+      },
+      "index": 13,
+      "n": 12,
+      "paired_bounds": {
+        "max_diff_correct": 1,
+        "max_difference": 0.083333333,
+        "min_diff_correct": -3,
+        "min_difference": -0.25
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.257952671,
+        -2.005918305,
+        0.198564715,
+        2.243583804,
+        0.286534728,
+        0.20097628,
+        0.054916048,
+        0.197048677,
+        -1.53093145,
+        0.359061478,
+        0.363774784,
+        0.379199947
+      ],
+      "preds_b": [
+        0.059082813,
+        0.389680538,
+        0.273143884,
+        0.168753714,
+        0.170384718,
+        0.085942364,
+        0.330996421,
+        0.062058055,
+        -0.883034512,
+        0.153910575,
+        0.381793391,
+        0.16591022
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 1e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.416666657,
+          "baseline_model_b": 0.5,
+          "reversal_model_a": 0.416666657,
+          "reversal_model_b": 0.333333343
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                12
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                12
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          12
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.416666667,
+        "model_b": 0.333333333
+      },
+      "seed": 20364174,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.3,
+        "model_b": 0.5
+      },
+      "index": 14,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.3,
+        "min_diff_correct": -6,
+        "min_difference": -0.6
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        -0.863759419,
+        1.200927785,
+        0.138372373,
+        0.340889091,
+        0.235640236,
+        0.057781685,
+        -2.141265055,
+        -2.138984992,
+        -1.398020926,
+        0.292611087
+      ],
+      "preds_b": [
+        0.357291899,
+        0.078874443,
+        0.264125433,
+        -1.302366186,
+        -0.793316653,
+        0.256849805,
+        0.398525668,
+        -0.969316922,
+        0.214941592,
+        -1.616875213
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 2.4e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.300000012,
+          "baseline_model_b": 0.5,
+          "reversal_model_a": 0.600000024,
+          "reversal_model_b": 0.300000012
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.6,
+        "model_b": 0.3
+      },
+      "seed": 20372093,
+      "targets": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "attempts": 4,
+      "baseline_schedule": [
+        [
+          0,
+          11
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.727272727,
+        "model_b": 0.454545455
+      },
+      "index": 15,
+      "n": 11,
+      "paired_bounds": {
+        "max_diff_correct": 5,
+        "max_difference": 0.454545455,
+        "min_diff_correct": -2,
+        "min_difference": -0.181818182
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        0.402636417,
+        0.12263594,
+        0.396340721,
+        -1.888032626,
+        0.174034845,
+        -0.304142435,
+        1.425782364,
+        0.173397433,
+        0.347870061,
+        2.380757479,
+        1.78451028
+      ],
+      "preds_b": [
+        0.138743701,
+        -0.155459418,
+        0.12407467,
+        0.267007019,
+        0.31946431,
+        0.177124075,
+        -0.368388851,
+        1.427038863,
+        -2.125243251,
+        0.154173097,
+        0.13708128
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 2.2e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.727272749,
+          "baseline_model_b": 0.454545468,
+          "reversal_model_a": 0.454545468,
+          "reversal_model_b": 0.636363626
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                11
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.454545455,
+        "model_b": 0.636363636
+      },
+      "seed": 20380012,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 2,
+      "baseline_schedule": [
+        [
+          0,
+          11
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.454545455,
+        "model_b": 0.636363636
+      },
+      "index": 16,
+      "n": 11,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.272727273,
+        "min_diff_correct": -4,
+        "min_difference": -0.363636364
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        -0.828953948,
+        0.392546864,
+        0.073368182,
+        0.364709204,
+        -2.192917622,
+        1.334181728,
+        0.16475976,
+        -2.270086107,
+        -2.119411077,
+        -1.681856679,
+        0.096194886
+      ],
+      "preds_b": [
+        0.188870497,
+        2.409113995,
+        0.356653757,
+        0.227218069,
+        0.33745075,
+        2.364792791,
+        0.084451587,
+        1.299156854,
+        0.353045774,
+        0.164896917,
+        -0.840556221
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 1.6e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.454545468,
+          "baseline_model_b": 0.636363626,
+          "reversal_model_a": 0.545454562,
+          "reversal_model_b": 0.272727281
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                10,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                10,
+                11
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.545454545,
+        "model_b": 0.272727273
+      },
+      "seed": 20387931,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "attempts": 3,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.5,
+        "model_b": 0.6
+      },
+      "index": 17,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 4,
+        "max_difference": 0.4,
+        "min_diff_correct": -2,
+        "min_difference": -0.2
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.124406846,
+        -1.54477924,
+        0.36097695,
+        0.136826306,
+        0.275584163,
+        0.261573711,
+        0.308201253,
+        0.173198995,
+        0.082443775,
+        0.323530057
+      ],
+      "preds_b": [
+        0.134117215,
+        0.164289629,
+        0.400041969,
+        -1.519140821,
+        0.194485624,
+        0.058403099,
+        -1.014258113,
+        0.366747264,
+        -0.869102423,
+        -0.509167991
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 2.4e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.5,
+          "baseline_model_b": 0.600000024,
+          "reversal_model_a": 0.600000024,
+          "reversal_model_b": 0.200000003
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.6,
+        "model_b": 0.2
+      },
+      "seed": 20395850,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "attempts": 2,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.7,
+        "model_b": 0.5
+      },
+      "index": 18,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 4,
+        "max_difference": 0.4,
+        "min_diff_correct": -2,
+        "min_difference": -0.2
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        2.413725,
+        0.211160272,
+        2.121286359,
+        0.206398251,
+        -1.422918769,
+        0.33182735,
+        0.200198609,
+        0.284837999,
+        0.252132261,
+        0.195202209
+      ],
+      "preds_b": [
+        0.32831617,
+        0.36243804,
+        -1.586322074,
+        0.135476509,
+        0.107371195,
+        -1.017329579,
+        0.18776254,
+        0.19271414,
+        0.350174314,
+        -0.407059338
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 2.4e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.699999988,
+          "baseline_model_b": 0.5,
+          "reversal_model_a": 0.400000006,
+          "reversal_model_b": 0.600000024
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                9,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.4,
+        "model_b": 0.6
+      },
+      "seed": 20403769,
+      "targets": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          9
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.333333333,
+        "model_b": 0.555555556
+      },
+      "index": 19,
+      "n": 9,
+      "paired_bounds": {
+        "max_diff_correct": 5,
+        "max_difference": 0.555555556,
+        "min_diff_correct": -3,
+        "min_difference": -0.333333333
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        1.880994143,
+        0.165798086,
+        0.137922004,
+        0.401281061,
+        0.168329888,
+        -0.803784519,
+        -2.137935404,
+        0.361346973,
+        0.330708336
+      ],
+      "preds_b": [
+        0.303647723,
+        0.335120252,
+        2.455408596,
+        -2.148090569,
+        0.316944506,
+        0.149412238,
+        0.051189286,
+        2.41913957,
+        -1.13411336
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 2.6e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.333333343,
+          "baseline_model_b": 0.555555582,
+          "reversal_model_a": 0.666666687,
+          "reversal_model_b": 0.111111112
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                9
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                9
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                7,
+                9
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.666666667,
+        "model_b": 0.111111111
+      },
+      "seed": 20411688,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          9
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.555555556,
+        "model_b": 0.444444444
+      },
+      "index": 20,
+      "n": 9,
+      "paired_bounds": {
+        "max_diff_correct": 5,
+        "max_difference": 0.555555556,
+        "min_diff_correct": -2,
+        "min_difference": -0.222222222
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        0.084301918,
+        0.067942788,
+        -1.756020424,
+        0.137090031,
+        0.115943396,
+        0.122385514,
+        0.059247828,
+        -0.791739702,
+        0.191214562
+      ],
+      "preds_b": [
+        0.277369952,
+        0.132939778,
+        -2.140051296,
+        1.891444402,
+        -1.940162817,
+        1.911085861,
+        0.078067041,
+        0.281949027,
+        -0.562657725
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 2.6e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.555555582,
+          "baseline_model_b": 0.444444448,
+          "reversal_model_a": 0.444444448,
+          "reversal_model_b": 0.666666687
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                9
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                9
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                9
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                9
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.444444444,
+        "model_b": 0.666666667
+      },
+      "seed": 20419607,
+      "targets": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.6,
+        "model_b": 0.8
+      },
+      "index": 21,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 5,
+        "max_difference": 0.5,
+        "min_diff_correct": -4,
+        "min_difference": -0.4
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.260684989,
+        -1.263113283,
+        0.27580305,
+        -1.030036752,
+        0.297250835,
+        0.415239768,
+        0.086446124,
+        0.202479624,
+        0.248608197,
+        -1.114262401
+      ],
+      "preds_b": [
+        -1.078296946,
+        0.07456785,
+        1.201975799,
+        0.376813935,
+        0.332481822,
+        0.328553376,
+        0.346232678,
+        0.080678827,
+        0.110162703,
+        0.21983915
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 2.4e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.600000024,
+          "baseline_model_b": 0.800000012,
+          "reversal_model_a": 0.699999988,
+          "reversal_model_b": 0.200000003
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.7,
+        "model_b": 0.2
+      },
+      "seed": 20427526,
+      "targets": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 2,
+      "baseline_schedule": [
+        [
+          0,
+          12
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.75,
+        "model_b": 0.666666667
+      },
+      "index": 22,
+      "n": 12,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.25,
+        "min_diff_correct": -7,
+        "min_difference": -0.583333333
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        0.231418905,
+        0.188417907,
+        0.103239601,
+        0.15364176,
+        0.066212576,
+        -1.694083251,
+        -1.632406955,
+        0.163126486,
+        0.250999751,
+        -1.753195963,
+        0.072392509,
+        0.091796998
+      ],
+      "preds_b": [
+        0.160208485,
+        0.347847765,
+        0.180948815,
+        -0.342979772,
+        0.059533107,
+        0.391912172,
+        0.216978961,
+        0.284707525,
+        0.14251047,
+        2.307310299,
+        0.158593171,
+        -2.12575497
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 2e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.75,
+          "baseline_model_b": 0.666666687,
+          "reversal_model_a": 0.166666672,
+          "reversal_model_b": 0.75
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                12
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                10,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                10,
+                12
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.166666667,
+        "model_b": 0.75
+      },
+      "seed": 20435445,
+      "targets": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          12
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.333333333,
+        "model_b": 0.5
+      },
+      "index": 23,
+      "n": 12,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.25,
+        "min_diff_correct": -4,
+        "min_difference": -0.333333333
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.354153119,
+        0.398792269,
+        0.203554076,
+        0.285963803,
+        0.193915901,
+        1.381238181,
+        -2.206289482,
+        0.243477839,
+        0.099768558,
+        0.075713077,
+        0.271626856,
+        0.060573138
+      ],
+      "preds_b": [
+        0.062817425,
+        1.539145222,
+        -0.375834893,
+        0.401991884,
+        0.188274041,
+        -0.72125981,
+        0.281894542,
+        0.323837505,
+        -1.646092014,
+        2.405717133,
+        0.064592909,
+        1.37949403
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 1e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.333333343,
+          "baseline_model_b": 0.5,
+          "reversal_model_a": 0.75,
+          "reversal_model_b": 0.5
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                12
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                8,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                8,
+                12
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          8,
+          12
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.75,
+        "model_b": 0.5
+      },
+      "seed": 20443364,
+      "targets": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          12
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.333333333,
+        "model_b": 0.5
+      },
+      "index": 24,
+      "n": 12,
+      "paired_bounds": {
+        "max_diff_correct": 4,
+        "max_difference": 0.333333333,
+        "min_diff_correct": -3,
+        "min_difference": -0.25
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.2448017,
+        0.092861857,
+        0.192214852,
+        0.24056298,
+        0.279890674,
+        -1.573931527,
+        0.327667022,
+        -1.790336263,
+        0.255096132,
+        -0.379440826,
+        0.194858717,
+        0.217926608
+      ],
+      "preds_b": [
+        0.06443863,
+        -1.218067077,
+        0.349188669,
+        -2.385106255,
+        2.312970433,
+        0.33751651,
+        -1.508835548,
+        2.477287939,
+        0.278855405,
+        0.173394365,
+        0.055521878,
+        0.226915223
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 1e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.333333343,
+          "baseline_model_b": 0.5,
+          "reversal_model_a": 0.75,
+          "reversal_model_b": 0.416666657
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                12
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                12
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                11,
+                12
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          4
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.75,
+        "model_b": 0.416666667
+      },
+      "seed": 20451283,
+      "targets": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "attempts": 2,
+      "baseline_schedule": [
+        [
+          0,
+          11
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.454545455,
+        "model_b": 0.545454545
+      },
+      "index": 25,
+      "n": 11,
+      "paired_bounds": {
+        "max_diff_correct": 4,
+        "max_difference": 0.363636364,
+        "min_diff_correct": -5,
+        "min_difference": -0.454545455
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.172820167,
+        -0.59721144,
+        0.132444517,
+        0.337948819,
+        0.232669078,
+        -1.757361905,
+        0.358078446,
+        0.277669415,
+        -2.047172697,
+        0.228423142,
+        0.251782091
+      ],
+      "preds_b": [
+        0.06452841,
+        0.1232616,
+        0.208459724,
+        0.224752905,
+        0.330290373,
+        0.292083279,
+        -0.956992238,
+        0.338541573,
+        0.177836225,
+        0.276604811,
+        -1.887014588
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 2.2e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.454545468,
+          "baseline_model_b": 0.545454562,
+          "reversal_model_a": 0.727272749,
+          "reversal_model_b": 0.363636374
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                11
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                8,
+                11
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.727272727,
+        "model_b": 0.363636364
+      },
+      "seed": 20459202,
+      "targets": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 2,
+      "baseline_schedule": [
+        [
+          0,
+          9
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.666666667,
+        "model_b": 0.333333333
+      },
+      "index": 26,
+      "n": 9,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.333333333,
+        "min_diff_correct": -2,
+        "min_difference": -0.222222222
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        -1.875689295,
+        0.178205173,
+        0.249856635,
+        0.326304266,
+        0.310259272,
+        -1.099252872,
+        -1.320726582,
+        0.201631,
+        0.337219096
+      ],
+      "preds_b": [
+        0.302271904,
+        2.32138797,
+        0.258984864,
+        0.167970542,
+        0.103217138,
+        0.178378476,
+        0.230913452,
+        -2.348684169,
+        -1.754617384
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 2.6e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.666666687,
+          "baseline_model_b": 0.333333343,
+          "reversal_model_a": 0.333333343,
+          "reversal_model_b": 0.555555582
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                9
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                9
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                7,
+                9
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.333333333,
+        "model_b": 0.555555556
+      },
+      "seed": 20467121,
+      "targets": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 1,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.4,
+        "model_b": 0.2
+      },
+      "index": 27,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 2,
+        "max_difference": 0.2,
+        "min_diff_correct": -3,
+        "min_difference": -0.3
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        -1.913397281,
+        -2.278006411,
+        0.178025782,
+        0.380362606,
+        0.253792287,
+        0.303654756,
+        -2.091956923,
+        0.2757987,
+        -1.746664841,
+        0.249023367
+      ],
+      "preds_b": [
+        0.390224057,
+        -1.065174155,
+        0.11195793,
+        0.150626482,
+        0.155999771,
+        0.269978951,
+        0.139377886,
+        0.313863551,
+        0.094046516,
+        -2.190394471
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 1.2e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.400000006,
+          "baseline_model_b": 0.200000003,
+          "reversal_model_a": 0.400000006,
+          "reversal_model_b": 0.699999988
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.4,
+        "model_b": 0.7
+      },
+      "seed": 20475040,
+      "targets": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 2,
+      "baseline_schedule": [
+        [
+          0,
+          10
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.6,
+        "model_b": 0.7
+      },
+      "index": 28,
+      "n": 10,
+      "paired_bounds": {
+        "max_diff_correct": 3,
+        "max_difference": 0.3,
+        "min_diff_correct": -3,
+        "min_difference": -0.3
+      },
+      "predicted_baseline_winner": "model_b",
+      "predicted_reversal_winner": "model_a",
+      "preds_a": [
+        0.36468276,
+        0.397657503,
+        -0.789123329,
+        -0.723495837,
+        0.311090799,
+        0.219956003,
+        0.283618933,
+        0.122378166,
+        -0.51179807,
+        0.140407678
+      ],
+      "preds_b": [
+        0.094864148,
+        -1.134892309,
+        0.357219938,
+        -2.456437996,
+        0.382519896,
+        -1.990316211,
+        0.308439641,
+        -1.778296101,
+        0.10700837,
+        0.382086586
+      ],
+      "replay": {
+        "baseline_winner": "model_b",
+        "max_abs_prediction_error": 2.4e-08,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.600000024,
+          "baseline_model_b": 0.699999988,
+          "reversal_model_a": 0.600000024,
+          "reversal_model_b": 0.300000012
+        },
+        "reversal_winner": "model_a",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                10
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                8,
+                10
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.6,
+        "model_b": 0.3
+      },
+      "seed": 20482959,
+      "targets": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "attempts": 3,
+      "baseline_schedule": [
+        [
+          0,
+          8
+        ]
+      ],
+      "baseline_scores": {
+        "model_a": 0.25,
+        "model_b": 0.125
+      },
+      "index": 29,
+      "n": 8,
+      "paired_bounds": {
+        "max_diff_correct": 1,
+        "max_difference": 0.125,
+        "min_diff_correct": -3,
+        "min_difference": -0.375
+      },
+      "predicted_baseline_winner": "model_a",
+      "predicted_reversal_winner": "model_b",
+      "preds_a": [
+        0.142891355,
+        0.248725108,
+        -1.169794735,
+        -0.25270455,
+        0.329117593,
+        0.252972981,
+        -0.477632556,
+        0.333793519
+      ],
+      "preds_b": [
+        0.090569985,
+        0.126543128,
+        0.117623934,
+        -2.201889415,
+        0.251304099,
+        0.293328712,
+        1.974441545,
+        -1.168257777
+      ],
+      "replay": {
+        "baseline_winner": "model_a",
+        "max_abs_prediction_error": 0.0,
+        "replay_matches_prediction": true,
+        "replayed": {
+          "baseline_model_a": 0.25,
+          "baseline_model_b": 0.125,
+          "reversal_model_a": 0.125,
+          "reversal_model_b": 0.5
+        },
+        "reversal_winner": "model_b",
+        "schedule_shared_for_both_models": true,
+        "schedules_used": {
+          "baseline": {
+            "model_a": [
+              [
+                0,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                8
+              ]
+            ]
+          },
+          "reversal": {
+            "model_a": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                7,
+                8
+              ]
+            ],
+            "model_b": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                7,
+                8
+              ]
+            ]
+          }
+        },
+        "winner_changed": true
+      },
+      "reversal_schedule": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "reversal_scores": {
+        "model_a": 0.125,
+        "model_b": 0.5
+      },
+      "seed": 20490878,
+      "targets": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "max_abs_replay_error": 2.6e-08,
+  "metric": "BinaryAccuracy",
+  "n_fixtures": 30,
+  "replay_success_cases": 30,
+  "reversal_cases": 30,
+  "seed_base": 20261227,
+  "seed_step": 7919,
+  "shared_schedule_cases": 30,
+  "suite": "paired_shared_schedule_reversals",
+  "tolerance": 1e-06,
+  "torchmetrics_version": "1.8.2",
+  "unshared_schedule_witnesses": 0
+}
